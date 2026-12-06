@@ -1,0 +1,6619 @@
+[
+ {
+  "id": "INF-001",
+  "topik": "HTML & CSS — Pengenalan Web & Tools",
+  "materi": "Pengenalan Web & Tools",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang siswa membaca artikel sejarah internet. Di artikel itu tertulis bahwa organisasi W3C didirikan oleh orang yang sama dengan pencipta World Wide Web. Siapakah tokoh yang dimaksud?",
+  "options": [
+   {
+    "text": "Vint Cerf",
+    "correct": false
+   },
+   {
+    "text": "Tim Berners-Lee",
+    "correct": true
+   },
+   {
+    "text": "Larry Page",
+    "correct": false
+   },
+   {
+    "text": "Jeff Bezos",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tim Berners-Lee menciptakan World Wide Web dan mendirikan W3C.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-002",
+  "topik": "HTML & CSS — Pengenalan Web & Tools",
+  "materi": "Pengenalan Web & Tools",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Rania membuka sebuah situs berita. Data halaman itu berpindah dari web server ke browser di laptopnya. Protokol standar yang mengatur perpindahan data tersebut adalah ...",
+  "options": [
+   {
+    "text": "FTP",
+    "correct": false
+   },
+   {
+    "text": "HTTP",
+    "correct": true
+   },
+   {
+    "text": "SMTP",
+    "correct": false
+   },
+   {
+    "text": "DNS",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "HTTP adalah protokol standar untuk mentransfer data antara web server dan web browser.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-003",
+  "topik": "HTML & CSS — Pengenalan Web & Tools",
+  "materi": "Pengenalan Web & Tools",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam analogi anatomi front-end web, HTML diibaratkan sebagai bagian tubuh yang memberi bentuk dan struktur dasar halaman. Perumpamaan yang tepat untuk HTML adalah ...",
+  "options": [
+   {
+    "text": "Pakaian dan gaya penampilan",
+    "correct": false
+   },
+   {
+    "text": "Kerangka dan struktur tubuh",
+    "correct": true
+   },
+   {
+    "text": "Riasan wajah",
+    "correct": false
+   },
+   {
+    "text": "Gerakan dan tingkah laku",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "HTML memberi struktur dan kerangka halaman web, seperti tulang pada tubuh.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-004",
+  "topik": "HTML & CSS — Pengenalan Web & Tools",
+  "materi": "Pengenalan Web & Tools",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dimas baru saja menulis kode HTML yang panjang di VS Code. Ia ingin merapikan indentasi seluruh kode itu dengan satu perintah cepat. Pintasan keyboard yang ia pakai adalah ...",
+  "options": [
+   {
+    "text": "Ctrl + S",
+    "correct": false
+   },
+   {
+    "text": "Shift + Alt + F",
+    "correct": true
+   },
+   {
+    "text": "Ctrl + /",
+    "correct": false
+   },
+   {
+    "text": "Alt + Tab",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Shift + Alt + F di VS Code berfungsi memformat dan merapikan susunan kode secara otomatis.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-005",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di baris paling atas dokumen HTML5 buatannya, Sinta menulis sebuah petunjuk agar browser menampilkan halaman memakai standar HTML5. Baris yang ia tulis adalah ...",
+  "options": [
+   {
+    "text": "<html lang=\"id\">",
+    "correct": false
+   },
+   {
+    "text": "<!DOCTYPE html>",
+    "correct": true
+   },
+   {
+    "text": "<meta charset=\"utf-8\">",
+    "correct": false
+   },
+   {
+    "text": "<head>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "<!DOCTYPE html> di baris pertama memberi tahu browser bahwa dokumen memakai standar HTML5.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-006",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bagian dokumen HTML yang berisi judul halaman dan berbagai metadata, tetapi tidak tampil sebagai isi halaman di browser, adalah ...",
+  "options": [
+   {
+    "text": "<body>",
+    "correct": false
+   },
+   {
+    "text": "<head>",
+    "correct": true
+   },
+   {
+    "text": "<footer>",
+    "correct": false
+   },
+   {
+    "text": "<main>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Elemen <head> menyimpan metadata dan informasi sistem yang tidak tampil secara visual.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-007",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Agar huruf Indonesia dan berbagai simbol khusus tampil dengan benar di semua browser, pengodean karakter yang sebaiknya ditulis di dalam <head> adalah ...",
+  "options": [
+   {
+    "text": "ASCII",
+    "correct": false
+   },
+   {
+    "text": "UTF-8",
+    "correct": true
+   },
+   {
+    "text": "ANSI",
+    "correct": false
+   },
+   {
+    "text": "ISO-8859-1",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "UTF-8 adalah pengodean karakter standar yang disarankan dalam HTML5.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-008",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam hierarki heading HTML, Dina ingin menulis judul utama halaman dengan ukuran huruf paling besar. Tag yang harus ia pakai adalah ...",
+  "options": [
+   {
+    "text": "<h6>",
+    "correct": false
+   },
+   {
+    "text": "<h3>",
+    "correct": false
+   },
+   {
+    "text": "<h1>",
+    "correct": true
+   },
+   {
+    "text": "<h5>",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tag <h1> menghasilkan ukuran teks heading paling besar, sedangkan <h6> paling kecil.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-009",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Untuk memberi jeda berupa garis mendatar di antara dua bagian artikel pada halaman web, tag yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "<br>",
+    "correct": false
+   },
+   {
+    "text": "<hr>",
+    "correct": true
+   },
+   {
+    "text": "<line>",
+    "correct": false
+   },
+   {
+    "text": "<div>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <hr> membuat garis pemisah horizontal pada halaman web.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-010",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kata 'PENTING' pada sebuah pengumuman harus tampil tebal dan juga dianggap penting maknanya oleh mesin pencari. Tag yang paling tepat untuk kata itu adalah ...",
+  "options": [
+   {
+    "text": "<b>",
+    "correct": false
+   },
+   {
+    "text": "<i>",
+    "correct": false
+   },
+   {
+    "text": "<strong>",
+    "correct": true
+   },
+   {
+    "text": "<u>",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tag <strong> menebalkan teks sekaligus memberi penekanan makna secara semantik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-011",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Budi menulis catatan untuk dirinya sendiri di dalam kode HTML. Catatan itu tidak boleh tampil di browser. Penulisan komentar yang benar adalah ...",
+  "options": [
+   {
+    "text": "// Ini komentar",
+    "correct": false
+   },
+   {
+    "text": "<!-- Ini komentar -->",
+    "correct": true
+   },
+   {
+    "text": "/* Ini komentar */",
+    "correct": false
+   },
+   {
+    "text": "# Ini komentar",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Komentar HTML ditulis di antara <!-- dan --> sehingga tidak tampil di browser.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-012",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Tag meta description membuat isi paragraf artikel muncul otomatis di halaman web.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Meta description hanya memberi ringkasan untuk mesin pencari, bukan menampilkan paragraf konten.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-013",
+  "topik": "HTML & CSS — Struktur & Teks HTML",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Tag <b> dan <i> memberi penekanan makna yang sama kuatnya dengan <strong> dan <em> bagi mesin pencari.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Tag <b> dan <i> hanya mengatur tampilan, sedangkan <strong> dan <em> memberi penekanan makna semantik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-014",
+  "topik": "HTML & CSS — List, Hyperlink & Image",
+  "materi": "List, Hyperlink & Image",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Untuk menulis daftar langkah memasak yang harus berurutan dari nomor 1 sampai 5, pasangan tag yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "<ul> dan <li>",
+    "correct": false
+   },
+   {
+    "text": "<ol> dan <li>",
+    "correct": true
+   },
+   {
+    "text": "<dl> dan <dd>",
+    "correct": false
+   },
+   {
+    "text": "<table> dan <tr>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Ordered list memakai <ol> sebagai wadah dan <li> untuk tiap butir berurutan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-015",
+  "topik": "HTML & CSS — List, Hyperlink & Image",
+  "materi": "List, Hyperlink & Image",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Tautan 'Lihat Peta' pada web sekolah harus terbuka di tab baru supaya halaman sekolah tetap terbuka. Atribut yang ditambahkan pada tag <a> adalah ...",
+  "options": [
+   {
+    "text": "target=\"_self\"",
+    "correct": false
+   },
+   {
+    "text": "target=\"_blank\"",
+    "correct": true
+   },
+   {
+    "text": "target=\"_parent\"",
+    "correct": false
+   },
+   {
+    "text": "href=\"_blank\"",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Atribut target=\"_blank\" membuka tautan di tab atau jendela baru.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-016",
+  "topik": "HTML & CSS — List, Hyperlink & Image",
+  "materi": "List, Hyperlink & Image",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Foto kegiatan gagal dimuat karena koneksi lambat. Teks pengganti yang tampil sebagai ganti foto itu diatur dengan atribut ...",
+  "options": [
+   {
+    "text": "src",
+    "correct": false
+   },
+   {
+    "text": "alt",
+    "correct": true
+   },
+   {
+    "text": "title",
+    "correct": false
+   },
+   {
+    "text": "href",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Atribut alt pada tag <img> menampilkan teks alternatif saat gambar gagal dimuat.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-017",
+  "topik": "HTML & CSS — List, Hyperlink & Image",
+  "materi": "List, Hyperlink & Image",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Menambahkan target=\"_blank\" pada tautan membuat halaman tujuan terbuka di tab baru, bukan menggantikan halaman yang sedang dibuka.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "target=\"_blank\" memang membuka tautan di tab atau jendela baru.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-018",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Buatlah tabel daftar piket kelas dengan 3 kolom (No, Nama Siswa, Hari Piket) dan 2 baris data. Tuliskan sintaks kode HTML lengkap untuk membentuk tabel tersebut!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: memakai tag <table> sebagai wadah; baris judul memakai <tr> berisi <th> (No, Nama Siswa, Hari Piket); tiap baris data memakai <tr> berisi <td>; jumlah kolom konsisten 3 di semua baris; tag ditutup dengan benar.",
+  "pairs": []
+ },
+ {
+  "id": "INF-019",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Andi membuat tabel nilai di web kelas. Ia ingin menambahkan satu baris baru berisi data seorang siswa. Tag yang dipakai untuk membuat baris baru itu adalah ...",
+  "options": [
+   {
+    "text": "<td>",
+    "correct": false
+   },
+   {
+    "text": "<tr>",
+    "correct": true
+   },
+   {
+    "text": "<th>",
+    "correct": false
+   },
+   {
+    "text": "<table>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <tr> menentukan satu baris baru pada tabel HTML.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-020",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah sel judul pada tabel jadwal harus membentang selebar 4 kolom. Atribut yang ditulis pada sel tersebut adalah ...",
+  "options": [
+   {
+    "text": "colspan=\"3\"",
+    "correct": false
+   },
+   {
+    "text": "rowspan=\"4\"",
+    "correct": false
+   },
+   {
+    "text": "colspan=\"4\"",
+    "correct": true
+   },
+   {
+    "text": "span=\"4\"",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Atribut colspan menggabungkan beberapa kolom secara horizontal; nilainya sama dengan jumlah kolom yang digabung.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-021",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sari membuat tabel harga di web toko. Jarak antar garis pembatas sel terlihat terlalu rapat sehingga tabel sulit dibaca. Properti CSS untuk mengatur jarak antar garis pembatas sel tabel adalah ...",
+  "options": [
+   {
+    "text": "border-collapse",
+    "correct": false
+   },
+   {
+    "text": "cell-padding",
+    "correct": false
+   },
+   {
+    "text": "border-spacing",
+    "correct": true
+   },
+   {
+    "text": "table-gap",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Properti border-spacing mengatur jarak antar garis pembatas (border) sel-sel tabel.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-022",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam struktur tabel HTML, satu baris utuh — misalnya baris berisi Nama, Kelas, dan Nilai — dibungkus oleh tag ...",
+  "options": [
+   {
+    "text": "<td>",
+    "correct": false
+   },
+   {
+    "text": "<tr>",
+    "correct": true
+   },
+   {
+    "text": "<th>",
+    "correct": false
+   },
+   {
+    "text": "<caption>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <tr> membungkus satu baris tabel, sedangkan <td> dan <th> adalah sel di dalam baris itu.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-023",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada tabel daftar harga, baris paling atas berisi judul kolom 'Barang', 'Harga', dan 'Stok' yang tampil tebal dan rata tengah. Tag yang dipakai untuk sel judul kolom itu adalah ...",
+  "options": [
+   {
+    "text": "<td>",
+    "correct": false
+   },
+   {
+    "text": "<tr>",
+    "correct": false
+   },
+   {
+    "text": "<th>",
+    "correct": true
+   },
+   {
+    "text": "<caption>",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tag <th> dipakai untuk sel kepala tabel (judul kolom) dan tampil tebal secara bawaan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-024",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada tabel absensi, sel yang berisi nama siswa 'Putri' dan keterangan 'Hadir' ditulis memakai tag ...",
+  "options": [
+   {
+    "text": "<th>",
+    "correct": false
+   },
+   {
+    "text": "<td>",
+    "correct": true
+   },
+   {
+    "text": "<tr>",
+    "correct": false
+   },
+   {
+    "text": "<table>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <td> dipakai untuk sel data biasa di dalam baris tabel.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-025",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sel khusus untuk judul kolom pada sebuah tabel, yang tampil tebal secara bawaan, dibuat dengan tag ...",
+  "options": [
+   {
+    "text": "<td>",
+    "correct": false
+   },
+   {
+    "text": "<tr>",
+    "correct": false
+   },
+   {
+    "text": "<thead>",
+    "correct": false
+   },
+   {
+    "text": "<th>",
+    "correct": true
+   }
+  ],
+  "answer": "D",
+  "explanation": "Tag <th> adalah sel judul kolom pada tabel; <thead> hanya membungkus kelompok baris kepala tabel.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-026",
+  "topik": "HTML & CSS — HTML Table",
+  "materi": "HTML Table",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Kalau ingin menggabungkan dua sel yang bersebelahan ke kanan, atribut yang dipakai adalah rowspan.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Rowspan menggabungkan sel ke arah bawah (vertikal); penggabungan ke samping memakai colspan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-027",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Formulir pendaftaran lomba harus mengirim data ke halaman proses.php. Atribut pada tag <form> yang menentukan alamat tujuan pengiriman data itu adalah ...",
+  "options": [
+   {
+    "text": "method",
+    "correct": false
+   },
+   {
+    "text": "action",
+    "correct": true
+   },
+   {
+    "text": "target",
+    "correct": false
+   },
+   {
+    "text": "name",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Atribut action pada <form> mengatur URL tujuan data formulir dikirim.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-028",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada formulir login, panitia ingin data dikirim dengan cara yang tidak terlihat di alamat browser. Atribut yang mengatur cara pengiriman data formulir adalah ...",
+  "options": [
+   {
+    "text": "action",
+    "correct": false
+   },
+   {
+    "text": "method",
+    "correct": true
+   },
+   {
+    "text": "enctype",
+    "correct": false
+   },
+   {
+    "text": "target",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Atribut method pada <form> menentukan metode pengiriman data, misalnya get atau post.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-029",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam sebuah formulir, peserta hanya boleh memilih satu jenjang lomba, SMP atau SMA. Jenis input yang tepat untuk pilihan tunggal itu adalah ...",
+  "options": [
+   {
+    "text": "type=\"checkbox\"",
+    "correct": false
+   },
+   {
+    "text": "type=\"radio\"",
+    "correct": true
+   },
+   {
+    "text": "type=\"text\"",
+    "correct": false
+   },
+   {
+    "text": "<select>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Input radio hanya mengizinkan satu pilihan dari sekelompok opsi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-030",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kolom 'Alasan mengikuti lomba' pada formulir harus menampung jawaban sepanjang beberapa kalimat. Elemen formulir yang tepat untuk masukan teks panjang itu adalah ...",
+  "options": [
+   {
+    "text": "<input type=\"text\">",
+    "correct": false
+   },
+   {
+    "text": "<textarea>",
+    "correct": true
+   },
+   {
+    "text": "<select>",
+    "correct": false
+   },
+   {
+    "text": "<input type=\"longtext\">",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Elemen <textarea> menerima masukan teks panjang bernilai multi-baris.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-031",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Fajar mengisi formulir beasiswa dan menemukan kolom 'Ceritakan prestasimu' yang luas dan tinggi, cocok untuk jawaban yang panjang. Elemen formulir tersebut adalah ...",
+  "options": [
+   {
+    "text": "<input type=\"text\">",
+    "correct": false
+   },
+   {
+    "text": "<select>",
+    "correct": false
+   },
+   {
+    "text": "<textarea>",
+    "correct": true
+   },
+   {
+    "text": "<button>",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Kolom masukan teks yang luas dan tinggi untuk jawaban panjang dibuat dengan <textarea>.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-032",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Untuk menampung seluruh isian pendaftaran ekstrakurikuler — nama, kelas, dan pilihan ekskul — dalam satu wadah, tag yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "<input>",
+    "correct": false
+   },
+   {
+    "text": "<form>",
+    "correct": true
+   },
+   {
+    "text": "<table>",
+    "correct": false
+   },
+   {
+    "text": "<div>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <form> membungkus seluruh elemen isian pada sebuah formulir.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-033",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Peserta lomba boleh memilih lebih dari satu bidang sekaligus, misalnya Sains dan Seni. Jenis input yang tepat untuk pilihan ganda itu adalah ...",
+  "options": [
+   {
+    "text": "type=\"radio\"",
+    "correct": false
+   },
+   {
+    "text": "type=\"checkbox\"",
+    "correct": true
+   },
+   {
+    "text": "type=\"text\"",
+    "correct": false
+   },
+   {
+    "text": "<select>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Input checkbox mengizinkan pengguna memilih lebih dari satu opsi sekaligus.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-034",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kolom 'Nama lengkap' pada sebuah formulir hanya membutuhkan satu baris teks singkat. Tag yang dipakai untuk kolom itu adalah ...",
+  "options": [
+   {
+    "text": "<textarea>",
+    "correct": false
+   },
+   {
+    "text": "<input type=\"text\">",
+    "correct": true
+   },
+   {
+    "text": "<input type=\"password\">",
+    "correct": false
+   },
+   {
+    "text": "<select>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Input type=\"text\" dipakai untuk masukan teks singkat satu baris.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-035",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Untuk membuat tombol 'Kirim' pada sebuah formulir, tag yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "<input type=\"text\">",
+    "correct": false
+   },
+   {
+    "text": "<a>",
+    "correct": false
+   },
+   {
+    "text": "<button>",
+    "correct": true
+   },
+   {
+    "text": "<label>",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tag <button> dipakai untuk membuat tombol, misalnya tombol Kirim pada formulir.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-036",
+  "topik": "HTML & CSS — HTML Form",
+  "materi": "HTML Form",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Data sensitif seperti kata sandi sebaiknya dikirim dengan method=\"get\" karena lebih cepat.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Data sensitif sebaiknya memakai method=\"post\" karena datanya tidak tampil di alamat browser.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-037",
+  "topik": "HTML & CSS — Div, Span & Semantic HTML",
+  "materi": "Semantic HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Rudi membungkus bagian judul dan isi halaman profilnya dengan elemen <div>. Secara bawaan, tampilan elemen pembungkus tersebut adalah ...",
+  "options": [
+   {
+    "text": "Inline",
+    "correct": false
+   },
+   {
+    "text": "Block-level",
+    "correct": true
+   },
+   {
+    "text": "Flex",
+    "correct": false
+   },
+   {
+    "text": "None",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Elemen <div> bersifat block-level sehingga selalu mulai pada baris baru.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-038",
+  "topik": "HTML & CSS — Div, Span & Semantic HTML",
+  "materi": "Semantic HTML",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bagian web yang berisi menu utama seperti Beranda, Profil, dan Kontak dibungkus dengan tag semantik ...",
+  "options": [
+   {
+    "text": "<header>",
+    "correct": false
+   },
+   {
+    "text": "<nav>",
+    "correct": true
+   },
+   {
+    "text": "<aside>",
+    "correct": false
+   },
+   {
+    "text": "<section>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <nav> khusus membungkus bagian navigasi atau menu utama halaman web.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-039",
+  "topik": "HTML & CSS — Div, Span & Semantic HTML",
+  "materi": "Semantic HTML",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Tag <img> harus selalu ditulis berpasangan dengan tag penutup </img>.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Tag <img> adalah tag tunggal (void element) yang tidak membutuhkan tag penutup.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-040",
+  "topik": "HTML & CSS — Div, Span & Semantic HTML",
+  "materi": "Semantic HTML",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Kalau menulis dua elemen <span> berdampingan, keduanya otomatis jatuh ke baris yang berbeda seperti halnya elemen block.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Elemen <span> bersifat inline sehingga tidak membuat baris baru.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-041",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Jelaskan perbedaan tiga cara menulis CSS (Inline, Internal, dan External). Sebutkan cara mana yang paling baik untuk website sekolah yang punya banyak halaman, beserta alasannya!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: Inline ditulis di atribut style pada tag; Internal ditulis di dalam tag <style> pada <head> dan berlaku untuk satu halaman; External ditulis pada berkas .css terpisah lalu dihubungkan dengan <link>; untuk website banyak halaman paling baik External karena satu berkas dapat dipakai ulang dan mudah dipelihara.",
+  "pairs": []
+ },
+ {
+  "id": "INF-042",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Tono ingin memberi warna latar kuning hanya pada satu paragraf pengumuman, tanpa mengubah paragraf lain. Cara penulisan CSS yang paling praktis untuk satu elemen itu adalah ...",
+  "options": [
+   {
+    "text": "Inline CSS",
+    "correct": true
+   },
+   {
+    "text": "Internal CSS",
+    "correct": false
+   },
+   {
+    "text": "External CSS",
+    "correct": false
+   },
+   {
+    "text": "Bootstrap",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Inline CSS ditulis langsung pada elemen dan hanya memengaruhi elemen tersebut.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-043",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sinta memberi warna merah pada satu judul saja dengan menulis gaya langsung pada tag judul itu. Cara menulis CSS seperti itu dinamakan ...",
+  "options": [
+   {
+    "text": "External CSS",
+    "correct": false
+   },
+   {
+    "text": "Inline CSS",
+    "correct": true
+   },
+   {
+    "text": "Internal CSS",
+    "correct": false
+   },
+   {
+    "text": "Embedded CSS",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Inline CSS adalah gaya yang ditulis langsung pada atribut style suatu elemen HTML.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-044",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Berkas style.css dihubungkan ke halaman web dengan tag <link> yang diletakkan pada bagian ...",
+  "options": [
+   {
+    "text": "<body>",
+    "correct": false
+   },
+   {
+    "text": "<head>",
+    "correct": true
+   },
+   {
+    "text": "<footer>",
+    "correct": false
+   },
+   {
+    "text": "<title>",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tag <link> untuk External CSS diletakkan di dalam <head> dokumen HTML.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-045",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada halaman web kantin, kotak menu memiliki id 'menu-utama'. Supaya hanya kotak itu yang berubah warna, selector yang ditulis di CSS adalah ...",
+  "options": [
+   {
+    "text": ".menu-utama",
+    "correct": false
+   },
+   {
+    "text": "#menu-utama",
+    "correct": true
+   },
+   {
+    "text": "menu-utama",
+    "correct": false
+   },
+   {
+    "text": "*menu-utama",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Selector id diawali tanda pagar (#) diikuti nama id elemen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-046",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sinta mendesain web toko bunga. Ia ingin judul 'Promo Hari Ini' tampil berwarna merah muda. Properti CSS yang ia atur adalah ...",
+  "options": [
+   {
+    "text": "background-color",
+    "correct": false
+   },
+   {
+    "text": "color",
+    "correct": true
+   },
+   {
+    "text": "font-size",
+    "correct": false
+   },
+   {
+    "text": "border",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Properti color mengatur warna teks pada elemen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-047",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada web majalah sekolah, judul rubrik 'Opini' harus tampil miring. Properti CSS untuk membuat teks miring adalah ...",
+  "options": [
+   {
+    "text": "font-weight",
+    "correct": false
+   },
+   {
+    "text": "font-style",
+    "correct": true
+   },
+   {
+    "text": "text-align",
+    "correct": false
+   },
+   {
+    "text": "font-family",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Properti font-style dengan nilai italic membuat teks tampil miring.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-048",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Laras membuat kartu nama digital. Nama harus terbaca jelas di atas foto latar yang gelap, sehingga ia memberi warna latar biru pada kotak nama. Properti CSS untuk warna latar adalah ...",
+  "options": [
+   {
+    "text": "color",
+    "correct": false
+   },
+   {
+    "text": "background-color",
+    "correct": true
+   },
+   {
+    "text": "border-color",
+    "correct": false
+   },
+   {
+    "text": "font-size",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Properti background-color mengatur warna latar suatu elemen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-049",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada sebuah poster digital, tulisan judul 'Pentas Seni 2026' harus tampil jauh lebih besar daripada isi poster. Properti CSS yang mengatur ukuran huruf adalah ...",
+  "options": [
+   {
+    "text": "font-weight",
+    "correct": false
+   },
+   {
+    "text": "font-size",
+    "correct": true
+   },
+   {
+    "text": "line-height",
+    "correct": false
+   },
+   {
+    "text": "text-size",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Properti font-size mengatur ukuran huruf pada teks.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-050",
+  "topik": "HTML & CSS — CSS Dasar & Selector",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Satu berkas External CSS dapat dipakai bersama oleh banyak halaman web sekaligus.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "External CSS ditulis pada berkas terpisah sehingga dapat dipakai ulang pada banyak halaman.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-051",
+  "topik": "HTML & CSS — Box Model, Display & Overflow",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Rani menulis dua kata di dalam <span> pada satu baris yang sama. Karakteristik tampilan elemen inline itu adalah ...",
+  "options": [
+   {
+    "text": "Selalu membuat baris baru",
+    "correct": false
+   },
+   {
+    "text": "Tidak berpindah baris baru, serta lebar dan tingginya mengikuti isi konten",
+    "correct": true
+   },
+   {
+    "text": "Lebar dan tinggi dapat diatur bebas",
+    "correct": false
+   },
+   {
+    "text": "Tampil sebagai kotak blok penuh",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Elemen inline tidak berpindah baris baru dan ukurannya mengikuti isi kontennya.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-052",
+  "topik": "HTML & CSS — Box Model, Display & Overflow",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah kotak komentar di web hanya boleh menampilkan scrollbar saat isinya meluap. Nilai properti overflow yang tepat adalah ...",
+  "options": [
+   {
+    "text": "visible",
+    "correct": false
+   },
+   {
+    "text": "hidden",
+    "correct": false
+   },
+   {
+    "text": "auto",
+    "correct": true
+   },
+   {
+    "text": "scroll",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Nilai overflow: auto menambahkan scrollbar hanya ketika isi konten meluap.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-053",
+  "topik": "HTML & CSS — Box Model, Display & Overflow",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Rani menampilkan kartu produk berukuran 250 × 250 px. Foto di dalam kartu menempel pada tepi kartu sehingga terlihat sempit. Properti CSS untuk memberi jarak antara isi dan tepi dalam kotak adalah ...",
+  "options": [
+   {
+    "text": "margin",
+    "correct": false
+   },
+   {
+    "text": "padding",
+    "correct": true
+   },
+   {
+    "text": "border",
+    "correct": false
+   },
+   {
+    "text": "gap",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Padding memberi jarak antara isi konten dan tepi dalam suatu elemen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-054",
+  "topik": "HTML & CSS — Box Model, Display & Overflow",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Beberapa kotak produk di halaman toko online saling menempel tanpa jarak. Properti CSS untuk memberi jarak di luar kotak adalah ...",
+  "options": [
+   {
+    "text": "padding",
+    "correct": false
+   },
+   {
+    "text": "margin",
+    "correct": true
+   },
+   {
+    "text": "border",
+    "correct": false
+   },
+   {
+    "text": "gap",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Margin memberi jarak di luar elemen, sehingga kotak-kotak tidak saling menempel.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-055",
+  "topik": "HTML & CSS — Box Model, Display & Overflow",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Elemen inline seperti <span> dapat dibuat lebih lebar dan lebih tinggi sesuka hati dengan mengatur width dan height.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Elemen inline tidak dapat diatur lebar dan tingginya secara presisi dengan width dan height.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-056",
+  "topik": "HTML & CSS — Flexbox & Positioning",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di halaman utama web OSIS, tiga tombol menu harus tersebar rata ke samping di dalam wadah Flexbox. Properti untuk mengatur perataan itu adalah ...",
+  "options": [
+   {
+    "text": "align-items",
+    "correct": false
+   },
+   {
+    "text": "justify-content",
+    "correct": true
+   },
+   {
+    "text": "flex-direction",
+    "correct": false
+   },
+   {
+    "text": "flex-wrap",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Properti justify-content mengatur perataan elemen anak pada main axis Flexbox.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-057",
+  "topik": "HTML & CSS — Flexbox & Positioning",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Tombol 'Kembali ke Atas' harus tetap terlihat di pojok layar walaupun halaman di-scroll. Nilai position yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "absolute",
+    "correct": false
+   },
+   {
+    "text": "fixed",
+    "correct": true
+   },
+   {
+    "text": "relative",
+    "correct": false
+   },
+   {
+    "text": "sticky",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Nilai position: fixed membuat posisi elemen terkunci pada layar saat halaman di-scroll.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-058",
+  "topik": "HTML & CSS — Flexbox & Positioning",
+  "materi": "CSS Dasar & Layout",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Untuk menyusun baris menu dalam satu arah, Flexbox adalah pilihan yang tepat; untuk menyusun halaman berbentuk kisi dua arah, Grid lebih tepat.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Flexbox dirancang untuk tata letak satu dimensi, sedangkan Grid untuk tata letak dua dimensi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-059",
+  "topik": "HTML & CSS — Bootstrap",
+  "materi": "Bootstrap",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Paket berkas CSS dan JavaScript siap pakai untuk membuat komponen antarmuka yang responsif disebut ...",
+  "options": [
+   {
+    "text": "Bootstrap",
+    "correct": true
+   },
+   {
+    "text": "jQuery",
+    "correct": false
+   },
+   {
+    "text": "Laravel",
+    "correct": false
+   },
+   {
+    "text": "WordPress",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Bootstrap adalah framework berisi berkas CSS/JS siap pakai untuk komponen antarmuka responsif.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-060",
+  "topik": "HTML & CSS — Bootstrap",
+  "materi": "Bootstrap",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Setelah mengunduh Bootstrap, folder utama yang berisi berkas gaya dan skrip di dalamnya adalah ...",
+  "options": [
+   {
+    "text": "img/, video/, dan audio/",
+    "correct": false
+   },
+   {
+    "text": "css/, js/, dan fonts/",
+    "correct": true
+   },
+   {
+    "text": "html/, php/, dan sql/",
+    "correct": false
+   },
+   {
+    "text": "css/ saja",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Unduhan Bootstrap terdiri dari folder utama css/, js/, dan fonts/.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-061",
+  "topik": "HTML & CSS — Bootstrap",
+  "materi": "Bootstrap",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Jelaskan perbedaan peran HTML, CSS, dan JavaScript dalam sebuah halaman web, dan berikan satu contoh peran masing-masing pada halaman web sekolah!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: HTML menyusun struktur dan isi halaman (misalnya judul dan paragraf pengumuman); CSS mengatur tampilan dan gaya (misalnya warna dan tata letak pengumuman); JavaScript mengatur perilaku dan interaksi (misalnya tombol yang menampilkan atau menyembunyikan pengumuman).",
+  "pairs": []
+ },
+ {
+  "id": "INF-062",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah sekolah menyimpan data nilai di layanan daring sehingga guru dapat membukanya dari mana saja tanpa server sendiri. Tujuan utama layanan komputasi awan itu adalah ...",
+  "options": [
+   {
+    "text": "Mengurangi jumlah guru di sekolah",
+    "correct": false
+   },
+   {
+    "text": "Menyediakan layanan berbasis internet untuk pengelolaan data",
+    "correct": true
+   },
+   {
+    "text": "Membuat perangkat keras baru",
+    "correct": false
+   },
+   {
+    "text": "Menggantikan jaringan internet",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Cloud computing menyediakan layanan pengelolaan data berbasis internet.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-063",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam literasi digital, kemampuan dasar seseorang dalam memakai perangkat digital untuk mencari dan mengolah informasi disebut ...",
+  "options": [
+   {
+    "text": "Digital skills",
+    "correct": true
+   },
+   {
+    "text": "Cloud computing",
+    "correct": false
+   },
+   {
+    "text": "Big data",
+    "correct": false
+   },
+   {
+    "text": "Machine learning",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Digital skills adalah kemampuan mendasar dalam menggunakan perangkat digital.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-064",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Era Society 5.0 menempatkan teknologi untuk membantu menyelesaikan persoalan di masyarakat, misalnya kemacetan dan layanan kesehatan. Fokus utama era ini adalah ...",
+  "options": [
+   {
+    "text": "Menggantikan manusia dengan robot",
+    "correct": false
+   },
+   {
+    "text": "Pemecahan masalah sosial melalui teknologi",
+    "correct": true
+   },
+   {
+    "text": "Mempercepat produksi pabrik saja",
+    "correct": false
+   },
+   {
+    "text": "Menghapus semua pekerjaan manual",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Society 5.0 berfokus pada pemecahan masalah sosial melalui teknologi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-065",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perusahaan ritel memakai Big Data untuk berbagai keperluan berikut, kecuali ...",
+  "options": [
+   {
+    "text": "Membantu mengambil keputusan berbasis data",
+    "correct": false
+   },
+   {
+    "text": "Mengenali pola dari data yang sangat besar",
+    "correct": false
+   },
+   {
+    "text": "Mempercepat konektivitas perangkat keras",
+    "correct": true
+   },
+   {
+    "text": "Memprediksi tren dari data",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Big Data bermanfaat untuk analisis dan prediksi data, bukan untuk mempercepat konektivitas perangkat keras.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-066",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perusahaan e-commerce menyimpan jutaan data transaksi pelanggan setiap hari. Istilah untuk volume data yang sangat besar, baik terstruktur maupun tidak, adalah ...",
+  "options": [
+   {
+    "text": "Big Data",
+    "correct": true
+   },
+   {
+    "text": "Cloud Computing",
+    "correct": false
+   },
+   {
+    "text": "Internet of Things",
+    "correct": false
+   },
+   {
+    "text": "Blockchain",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Big Data menggambarkan volume data besar, baik terstruktur maupun tidak terstruktur.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-067",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah rumah pintar memakai banyak teknologi Internet of Things. Teknologi berikut terlibat di dalamnya, kecuali ...",
+  "options": [
+   {
+    "text": "Sensor",
+    "correct": false
+   },
+   {
+    "text": "Konektivitas internet",
+    "correct": false
+   },
+   {
+    "text": "Komputasi kuantum",
+    "correct": true
+   },
+   {
+    "text": "Perangkat pintar",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "IoT melibatkan sensor, konektivitas, dan perangkat pintar; komputasi kuantum bukan bagian dari IoT.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-068",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah pabrik memakai sensor, robot, dan komputasi awan agar mesin-mesinnya saling terhubung. Teknologi pendukung Revolusi Industri 4.0 yang dimaksud adalah ...",
+  "options": [
+   {
+    "text": "Mesin ketik",
+    "correct": false
+   },
+   {
+    "text": "Komputasi awan",
+    "correct": true
+   },
+   {
+    "text": "Radio analog",
+    "correct": false
+   },
+   {
+    "text": "Mesin uap",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Komputasi awan adalah salah satu teknologi pendukung Revolusi Industri 4.0.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-069",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Salah satu ciri khas Internet of Things adalah perangkat yang ...",
+  "options": [
+   {
+    "text": "Hanya bekerja tanpa internet",
+    "correct": false
+   },
+   {
+    "text": "Dapat berkomunikasi antar perangkat",
+    "correct": true
+   },
+   {
+    "text": "Tidak memakai sensor",
+    "correct": false
+   },
+   {
+    "text": "Hanya dipakai di pabrik",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Ciri khas IoT adalah kemampuan perangkat untuk berkomunikasi antar perangkat.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-070",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Buku 'Future Shock' yang membahas dampak perubahan teknologi yang sangat cepat terhadap kehidupan manusia ditulis oleh ...",
+  "options": [
+   {
+    "text": "Alvin Toffler",
+    "correct": true
+   },
+   {
+    "text": "Bill Gates",
+    "correct": false
+   },
+   {
+    "text": "Tim Berners-Lee",
+    "correct": false
+   },
+   {
+    "text": "Alan Turing",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Alvin Toffler adalah penulis buku Future Shock tentang revolusi digital.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-071",
+  "topik": "PAT — Teknologi Informasi Terkini",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Saat ini kecerdasan buatan sudah membantu banyak bidang pekerjaan berikut, kecuali ...",
+  "options": [
+   {
+    "text": "Pengenalan wajah",
+    "correct": false
+   },
+   {
+    "text": "Chatbot layanan pelanggan",
+    "correct": false
+   },
+   {
+    "text": "Penyusunan undang-undang",
+    "correct": true
+   },
+   {
+    "text": "Rekomendasi film",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "AI dipakai untuk pengenalan wajah, chatbot, dan rekomendasi; penyusunan undang-undang bukan penerapan AI yang dimaksud.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-072",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perhatikan potongan kode berikut: void setup() { pinMode(13, INPUT); } void loop() { digitalWrite(13, HIGH); delay(1000); digitalWrite(13, LOW); delay(1000); } Apa yang terjadi pada LED di pin 13?",
+  "options": [
+   {
+    "text": "LED berkedip normal",
+    "correct": false
+   },
+   {
+    "text": "LED tidak menyala karena pin 13 diatur sebagai input",
+    "correct": true
+   },
+   {
+    "text": "LED menyala terus tanpa padam",
+    "correct": false
+   },
+   {
+    "text": "Program berhenti di baris pertama",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Pin yang diatur sebagai INPUT tidak dapat menghidupkan LED; pinMode harus OUTPUT agar digitalWrite bekerja.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-073",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Fitur pada ponsel yang membuka kunci dengan mengenali wajah pemiliknya merupakan contoh penerapan ...",
+  "options": [
+   {
+    "text": "machine learning",
+    "correct": true
+   },
+   {
+    "text": "cloud computing",
+    "correct": false
+   },
+   {
+    "text": "blockchain",
+    "correct": false
+   },
+   {
+    "text": "virtual reality",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Pengenalan wajah untuk membuka kunci adalah contoh penerapan machine learning.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-074",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah bank memakai asisten virtual yang memahami pertanyaan nasabah dalam bahasa sehari-hari. Contoh penerapan teknologi tersebut adalah ...",
+  "options": [
+   {
+    "text": "chatbot untuk layanan pelanggan",
+    "correct": true
+   },
+   {
+    "text": "sensor suhu ruangan",
+    "correct": false
+   },
+   {
+    "text": "printer 3D",
+    "correct": false
+   },
+   {
+    "text": "kalkulator ilmiah",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Chatbot layanan pelanggan adalah contoh penerapan Natural Language Processing (NLP).",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-075",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam kecakapan literasi digital, kemampuan memahami dasar teknologi penting agar seseorang dapat ...",
+  "options": [
+   {
+    "text": "Menghafal semua kata sandi",
+    "correct": false
+   },
+   {
+    "text": "Mengakses informasi dan mengevaluasi keandalannya",
+    "correct": true
+   },
+   {
+    "text": "Membeli perangkat termahal",
+    "correct": false
+   },
+   {
+    "text": "Menghindari internet sama sekali",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Pemahaman dasar teknologi memberdayakan individu dalam mengakses informasi dan mengevaluasi keandalan sumbernya.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-076",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perhatikan kode berikut: void setup() {} void loop() { digitalWrite(9, HIGH); delay(2000); digitalWrite(9, LOW); } Fungsi delay(2000) pada kode di atas adalah untuk ...",
+  "options": [
+   {
+    "text": "Mempercepat program",
+    "correct": false
+   },
+   {
+    "text": "Menunda eksekusi program selama 2 detik",
+    "correct": true
+   },
+   {
+    "text": "Mengulang program dua kali",
+    "correct": false
+   },
+   {
+    "text": "Mematikan LED selamanya",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Fungsi delay() menunda eksekusi program selama waktu tertentu dalam milidetik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-077",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sinta memasang LED di pin 6 Arduino. Ia ingin LED menyala 3 detik lalu padam 1 detik, dan terus berulang. Urutan perintah yang benar adalah ...",
+  "options": [
+   {
+    "text": "digitalWrite(6, LOW); delay(3000); digitalWrite(6, HIGH); delay(1000);",
+    "correct": false
+   },
+   {
+    "text": "digitalWrite(6, HIGH); delay(3000); digitalWrite(6, LOW); delay(1000);",
+    "correct": true
+   },
+   {
+    "text": "pinMode(6, HIGH); delay(3000); pinMode(6, LOW); delay(1000);",
+    "correct": false
+   },
+   {
+    "text": "digitalWrite(6, HIGH); delay(300); digitalWrite(6, LOW); delay(100);",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "LED dinyalakan dengan digitalWrite HIGH selama 3000 ms, lalu dipadamkan dengan LOW selama 1000 ms.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-078",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam Tinkercad, Sinta ingin menggandakan sebuah objek kotak yang sudah ia buat tanpa menggambar ulang. Alat yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "Duplicate",
+    "correct": true
+   },
+   {
+    "text": "Delete",
+    "correct": false
+   },
+   {
+    "text": "Rotate",
+    "correct": false
+   },
+   {
+    "text": "Group",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Alat Duplicate dalam Tinkercad berfungsi membuat salinan objek yang dipilih.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-079",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam setiap program Arduino, ada dua fungsi yang wajib ditulis. Kedua fungsi utama itu adalah ...",
+  "options": [
+   {
+    "text": "setup() dan loop()",
+    "correct": true
+   },
+   {
+    "text": "start() dan stop()",
+    "correct": false
+   },
+   {
+    "text": "main() dan end()",
+    "correct": false
+   },
+   {
+    "text": "input() dan output()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Struktur program Arduino terdiri dari setup() yang dijalankan sekali dan loop() yang diulang terus-menerus.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-080",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Robot berbentuk manusia yang dirancang menyerupai gerak dan interaksi manusia dibedakan dari robot lain karena ...",
+  "options": [
+   {
+    "text": "Harganya paling murah",
+    "correct": false
+   },
+   {
+    "text": "Kemampuannya berinteraksi dengan lingkungan layaknya manusia",
+    "correct": true
+   },
+   {
+    "text": "Tidak memakai listrik",
+    "correct": false
+   },
+   {
+    "text": "Hanya dipakai di dapur",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Robot humanoid dibedakan oleh kemampuannya berinteraksi dengan lingkungan seperti manusia.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-081",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perhatikan kode berikut: void loop() { digitalWrite(13, HIGH); delay(1000); digitalWrite(13, LOW); delay(1000); } Penjelasan yang benar tentang program itu adalah ...",
+  "options": [
+   {
+    "text": "LED menyala terus",
+    "correct": false
+   },
+   {
+    "text": "LED menyala 1 detik lalu padam 1 detik, dan terus berulang",
+    "correct": true
+   },
+   {
+    "text": "LED padam terus",
+    "correct": false
+   },
+   {
+    "text": "LED menyala 1 menit sekali",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Program mengatur LED menyala 1 detik lalu padam 1 detik secara berulang.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-082",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada papan Arduino ada LED bawaan yang terpasang di pin LED_BUILTIN. Baris pinMode(LED_BUILTIN, OUTPUT) di dalam setup() berfungsi untuk ...",
+  "options": [
+   {
+    "text": "Mengatur pin LED bawaan sebagai output",
+    "correct": true
+   },
+   {
+    "text": "Membaca nilai dari LED",
+    "correct": false
+   },
+   {
+    "text": "Mematikan papan Arduino",
+    "correct": false
+   },
+   {
+    "text": "Menghubungkan LED ke internet",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perintah itu menginisialisasi pin LED bawaan sebagai output.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-083",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perhatikan kecakapan berikut! 1) Memakai kata sandi yang sama untuk semua akun. 2) Memeriksa kebenaran informasi sebelum membagikannya. 3) Memperbarui perangkat lunak secara berkala. Kecakapan literasi digital yang benar ditunjukkan nomor ...",
+  "options": [
+   {
+    "text": "1) dan 2)",
+    "correct": false
+   },
+   {
+    "text": "2) dan 3)",
+    "correct": true
+   },
+   {
+    "text": "1) dan 3)",
+    "correct": false
+   },
+   {
+    "text": "1), 2), dan 3)",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Memeriksa kebenaran informasi dan memperbarui perangkat lunak adalah kecakapan literasi digital yang benar.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-084",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Raka menulis program untuk lampu otomatis. Di dalamnya ada baris void setup() { pinMode(12, OUTPUT); Serial.begin(9600); } Apa peran baris setup() itu di dalam program Raka?",
+  "options": [
+   {
+    "text": "Menentukan pin 12 sebagai OUTPUT dan memulai komunikasi serial",
+    "correct": true
+   },
+   {
+    "text": "Mengulang program terus-menerus",
+    "correct": false
+   },
+   {
+    "text": "Mematikan pin 12",
+    "correct": false
+   },
+   {
+    "text": "Menghapus program dari papan",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi setup() berisi inisialisasi, antara lain menentukan pin 12 sebagai OUTPUT dan memulai komunikasi serial.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-085",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada potongan kode untuk menyalakan LED, fungsi digitalWrite(11, HIGH) memiliki arti ...",
+  "options": [
+   {
+    "text": "Menyalakan LED yang terhubung ke pin 11",
+    "correct": true
+   },
+   {
+    "text": "Mematikan LED di pin 11",
+    "correct": false
+   },
+   {
+    "text": "Membaca nilai sensor di pin 11",
+    "correct": false
+   },
+   {
+    "text": "Mengatur pin 11 sebagai input",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi digitalWrite(pin, HIGH) menghidupkan pin digital, misalnya menyalakan LED.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-086",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada sebuah rangkaian Arduino, papan berlubang yang dipakai untuk merangkai komponen tanpa solder dan berfungsi menghubungkan komponen elektronik disebut ...",
+  "options": [
+   {
+    "text": "breadboard",
+    "correct": true
+   },
+   {
+    "text": "resistor",
+    "correct": false
+   },
+   {
+    "text": "LED",
+    "correct": false
+   },
+   {
+    "text": "kabel USB",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Breadboard dipakai untuk membuat rangkaian sirkuit sementara tanpa solder.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-087",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sensor yang mendeteksi gerakan manusia berdasarkan perubahan radiasi inframerah disebut sensor ...",
+  "options": [
+   {
+    "text": "PIR (Passive Infra-Red)",
+    "correct": true
+   },
+   {
+    "text": "LDR",
+    "correct": false
+   },
+   {
+    "text": "DHT11",
+    "correct": false
+   },
+   {
+    "text": "Ultrasonik",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Sensor PIR mendeteksi gerakan dari perubahan radiasi inframerah tubuh manusia.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-088",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Teknologi Informasi Terkini",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perhatikan tindakan berikut! 1) Memakai kata sandi '12345'. 2) Membagikan kata sandi ke teman dekat. 3) Memperbarui perangkat lunak secara berkala. 4) Memakai kata sandi yang kuat dan berbeda tiap akun. 5) Tidak mengeklik tautan mencurigakan. Tindakan menjaga keamanan digital yang benar ditunjukkan nomor ...",
+  "options": [
+   {
+    "text": "1), 2), dan 3)",
+    "correct": false
+   },
+   {
+    "text": "3), 4), dan 5)",
+    "correct": true
+   },
+   {
+    "text": "1), 4), dan 5)",
+    "correct": false
+   },
+   {
+    "text": "2), 3), dan 4)",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Memperbarui perangkat lunak, memakai kata sandi kuat yang berbeda, dan tidak mengeklik tautan mencurigakan adalah tindakan keamanan yang benar.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-089",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Papan single board computer seperti Raspberry Pi dapat diprogram memakai bahasa Python.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Raspberry Pi dapat memakai Python sebagai bahasa pemrograman utama.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-090",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Sebuah kandang ayam otomatis memakai sensor suhu, kipas DC, dan Arduino Uno. Jelaskan: (a) komponen yang dibutuhkan beserta fungsi masing-masing, (b) cara kerja sistem saat suhu panas dan saat suhu normal, (c) contoh potongan kode intinya!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: menyebut sensor suhu (misalnya DHT11/LM35) + kipas DC + Arduino Uno + (relay/transistor, catu daya); logika benar (suhu di atas ambang batas/threshold -> kipas ON; suhu normal -> kipas OFF); kode memakai pinMode, analogRead/digitalRead, digitalWrite, dan delay; ada penjelasan setup vs loop.",
+  "pairs": []
+ },
+ {
+  "id": "INF-091",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Sekolahmu punya tiga papan: Arduino Uno, ESP32, dan Raspberry Pi Pico. Bandingkan ketiganya dari sisi chip pengendali, banyaknya pin GPIO, dan kemampuan nirkabelnya, lalu sebutkan satu proyek yang paling pas untuk tiap papan!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: Uno = ATmega328P, 14 pin digital, tanpa Wi-Fi/Bluetooth bawaan; ESP32 = dual-core, Wi-Fi + Bluetooth bawaan, GPIO lebih banyak; Raspberry Pi Pico = RP2040 dual-core ARM, GPIO banyak, tanpa Wi-Fi bawaan (versi Pico W ada Wi-Fi); contoh proyek sesuai karakter board (Uno: proyek dasar/LED/sensor; ESP32: IoT/Telegram/Wi-Fi; Pico: proyek komputasi ringkas/portabel).",
+  "pairs": []
+ },
+ {
+  "id": "INF-092",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Buatlah miniatur lampu lalu lintas untuk maket persimpangan sekolah memakai Arduino Uno. Lampu merah dipasang di pin 8, kuning di pin 9, dan hijau di pin 10, masing-masing lewat resistor. Uraikan rangkaiannya, tuliskan programnya, dan terangkan bagaimana cara mengatur lamanya tiap lampu menyala!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: rangkaian benar (LED + resistor ke pin 8/9/10 dan GND); kode memakai pinMode OUTPUT, digitalWrite HIGH/LOW bergantian merah-hijau-kuning dengan delay; durasi diubah lewat nilai delay() tiap lampu; urutan lampu benar (merah -> hijau -> kuning -> merah).",
+  "pairs": []
+ },
+ {
+  "id": "INF-093",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Rani selesai menulis program untuk lampu hias di Arduino IDE. Ia ingin menyimpan program itu. Format file standar program Arduino adalah ...",
+  "options": [
+   {
+    "text": ".ino",
+    "correct": true
+   },
+   {
+    "text": ".exe",
+    "correct": false
+   },
+   {
+    "text": ".html",
+    "correct": false
+   },
+   {
+    "text": ".py",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Program Arduino disimpan dalam format file .ino.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-094",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dimas membuat proyek papan nama bercahaya. Ia memasang LED ke pin 12 Arduino. Perintah digitalWrite(12, HIGH) pada programnya berfungsi untuk ...",
+  "options": [
+   {
+    "text": "Membaca nilai dari pin digital",
+    "correct": false
+   },
+   {
+    "text": "Menghidupkan pin digital",
+    "correct": true
+   },
+   {
+    "text": "Menulis nilai analog ke pin",
+    "correct": false
+   },
+   {
+    "text": "Mengatur pin sebagai input",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Fungsi digitalWrite(pin, HIGH) menghidupkan pin digital.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-095",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Lia memasang sensor cahaya di pin 5 dan buzzer di pin 6 Arduino. Perintah yang menentukan apakah pin dipakai sebagai input atau output adalah ...",
+  "options": [
+   {
+    "text": "pinMode()",
+    "correct": true
+   },
+   {
+    "text": "digitalWrite()",
+    "correct": false
+   },
+   {
+    "text": "delay()",
+    "correct": false
+   },
+   {
+    "text": "Serial.begin()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi pinMode() menentukan apakah pin digunakan sebagai input atau output.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-096",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bu Guru TIK menjelaskan perangkat lunak untuk menulis dan mengunggah program ke papan Arduino. Fungsi utama perangkat lunak Arduino IDE adalah ...",
+  "options": [
+   {
+    "text": "Mengedit foto kegiatan",
+    "correct": false
+   },
+   {
+    "text": "Membuat dan mengunggah program ke papan Arduino",
+    "correct": true
+   },
+   {
+    "text": "Menjalankan game edukasi",
+    "correct": false
+   },
+   {
+    "text": "Mengelola nilai siswa",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Arduino IDE berfungsi membuat dan mengunggah program ke papan Arduino.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-097",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam program bel rumah otomatis, ada baris delay(3000) setelah bunyi pertama. Apa kegunaan baris delay(3000) itu?",
+  "options": [
+   {
+    "text": "Menunda eksekusi program selama 3000 milidetik",
+    "correct": true
+   },
+   {
+    "text": "Menunda selama 3 menit",
+    "correct": false
+   },
+   {
+    "text": "Mengulang program 3000 kali",
+    "correct": false
+   },
+   {
+    "text": "Menghentikan program selamanya",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi delay() menunda eksekusi program selama waktu tertentu dalam milidetik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-098",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Papan komputer kecil seukuran kartu kredit yang dapat bekerja sendiri mengendalikan lampu dan sensor disebut single board controller. Fungsi utamanya adalah ...",
+  "options": [
+   {
+    "text": "Mencetak dokumen",
+    "correct": false
+   },
+   {
+    "text": "Mengendalikan perangkat input dan output secara mandiri",
+    "correct": true
+   },
+   {
+    "text": "Memperbesar sinyal Wi-Fi",
+    "correct": false
+   },
+   {
+    "text": "Menyimpan foto saja",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Fungsi utama single board controller adalah mengendalikan perangkat input dan output secara mandiri.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-099",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Saat membuka datasheet Arduino, Nadia menemukan istilah GPIO. Yang dimaksud dengan GPIO adalah ...",
+  "options": [
+   {
+    "text": "Pin input/output serbaguna yang dapat dikonfigurasi",
+    "correct": true
+   },
+   {
+    "text": "Jenis kabel data",
+    "correct": false
+   },
+   {
+    "text": "Nama library Arduino",
+    "correct": false
+   },
+   {
+    "text": "Tegangan catu daya",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "GPIO adalah pin input/output serbaguna yang dapat dikonfigurasi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-100",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Fajar menulis kode di dalam void setup(). Ia bertanya, kapan kode itu dijalankan? Kode di dalam setup() adalah ...",
+  "options": [
+   {
+    "text": "Fungsi untuk inisialisasi program yang dijalankan sekali",
+    "correct": true
+   },
+   {
+    "text": "Fungsi yang diulang terus-menerus",
+    "correct": false
+   },
+   {
+    "text": "Fungsi untuk mematikan papan",
+    "correct": false
+   },
+   {
+    "text": "Fungsi untuk menyimpan data",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi setup() berisi inisialisasi program yang dijalankan sekali saat awal.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-101",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Hampir semua klub robotik sekolah memakai papan kecil bernama Arduino. Keunggulan utama Arduino dalam proyek pendidikan adalah ...",
+  "options": [
+   {
+    "text": "Mudah digunakan dan berbasis open-source",
+    "correct": true
+   },
+   {
+    "text": "Harganya paling mahal",
+    "correct": false
+   },
+   {
+    "text": "Hanya bisa dipakai guru",
+    "correct": false
+   },
+   {
+    "text": "Tidak dapat diprogram ulang",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Arduino mudah digunakan dan berbasis open-source sehingga cocok untuk proyek pendidikan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-102",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kelas 10 belum punya papan Arduino asli untuk semua siswa, sehingga Bu Guru mengajak mereka mencoba rangkaian di simulator terlebih dahulu. Manfaat memakai simulator sebelum pengujian fisik adalah ...",
+  "options": [
+   {
+    "text": "Menghemat waktu dan biaya sebelum pengujian fisik",
+    "correct": true
+   },
+   {
+    "text": "Membuat program tidak perlu diuji lagi",
+    "correct": false
+   },
+   {
+    "text": "Menggantikan guru di kelas",
+    "correct": false
+   },
+   {
+    "text": "Membuat rangkaian menjadi permanen",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Simulator menghemat waktu dan biaya karena rangkaian dapat diuji tanpa perangkat fisik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-103",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di klub robotik ada Arduino Uno dan Arduino Mega. Saat memilih papan untuk proyek yang membutuhkan banyak pin, perbedaan keduanya adalah ...",
+  "options": [
+   {
+    "text": "Mega memiliki lebih banyak pin I/O dibandingkan Uno",
+    "correct": true
+   },
+   {
+    "text": "Uno memiliki lebih banyak pin I/O",
+    "correct": false
+   },
+   {
+    "text": "Keduanya punya jumlah pin yang sama",
+    "correct": false
+   },
+   {
+    "text": "Uno tidak punya pin digital",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Arduino Mega memiliki lebih banyak pin I/O dibandingkan Arduino Uno.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-104",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Raka membandingkan Raspberry Pi dengan komputer PC. Salah satu perbedaan papan single board computer dengan PC adalah ...",
+  "options": [
+   {
+    "text": "SBC tidak memiliki slot RAM tambahan",
+    "correct": true
+   },
+   {
+    "text": "SBC memakai layar lebih besar",
+    "correct": false
+   },
+   {
+    "text": "SBC tidak bisa diprogram",
+    "correct": false
+   },
+   {
+    "text": "SBC memakai hard disk besar",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Single board computer tidak memiliki slot RAM tambahan seperti pada PC.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-105",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dina sedang mengerjakan tugas lampu hias. Tanpa sengaja ia menuliskan fungsi setup() dua kali dalam satu program Arduino yang sama. Apa yang akan terjadi saat program itu dikompilasi oleh Arduino IDE?",
+  "options": [
+   {
+    "text": "Program berjalan dua kali lebih cepat",
+    "correct": false
+   },
+   {
+    "text": "Program akan mengalami kesalahan kompilasi",
+    "correct": true
+   },
+   {
+    "text": "Kedua setup() dijalankan bergantian",
+    "correct": false
+   },
+   {
+    "text": "Tidak terjadi apa-apa",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Program Arduino hanya boleh memiliki satu fungsi setup(); dua setup() menyebabkan kesalahan kompilasi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-106",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah papan Arduino diberi catu daya 15 volt, melebihi batas yang dianjurkan. Akibat yang mungkin terjadi adalah ...",
+  "options": [
+   {
+    "text": "Program berjalan lebih cepat",
+    "correct": false
+   },
+   {
+    "text": "Regulator pada papan Arduino menjadi panas dan rusak",
+    "correct": true
+   },
+   {
+    "text": "LED menjadi lebih terang dan awet",
+    "correct": false
+   },
+   {
+    "text": "Tidak ada pengaruh apa pun",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tegangan melebihi 12V membuat regulator pada papan Arduino menjadi panas dan rusak.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-107",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Arduino dikenal sebagai platform open-source. Maksud dari sebutan open-source pada Arduino adalah ...",
+  "options": [
+   {
+    "text": "Desain perangkat keras dan perangkat lunaknya tersedia untuk publik",
+    "correct": true
+   },
+   {
+    "text": "Hanya boleh dipakai di sekolah",
+    "correct": false
+   },
+   {
+    "text": "Tidak boleh diubah sama sekali",
+    "correct": false
+   },
+   {
+    "text": "Harus dibeli dengan lisensi mahal",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Konsep open-source pada Arduino berarti desain perangkat keras dan perangkat lunaknya tersedia untuk publik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-108",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah LED dipasang langsung ke pin Arduino tanpa resistor. Akibat yang terjadi adalah ...",
+  "options": [
+   {
+    "text": "LED akan terlalu panas dan rusak",
+    "correct": true
+   },
+   {
+    "text": "LED menjadi lebih hemat daya",
+    "correct": false
+   },
+   {
+    "text": "LED menyala lebih redup dan awet",
+    "correct": false
+   },
+   {
+    "text": "Tidak terjadi apa-apa",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Tanpa resistor, arus yang mengalir ke LED terlalu besar sehingga LED terlalu panas dan rusak.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-109",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bagas merancang lampu taman otomatis yang menyala saat hari mulai gelap. Modul sensor yang dipakai untuk mengukur intensitas cahaya di sekitar adalah ...",
+  "options": [
+   {
+    "text": "Modul sensor LDR",
+    "correct": true
+   },
+   {
+    "text": "Sensor suhu DHT11",
+    "correct": false
+   },
+   {
+    "text": "Sensor ultrasonik",
+    "correct": false
+   },
+   {
+    "text": "Sensor PIR",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Modul sensor LDR digunakan untuk mengukur intensitas cahaya di sekitar ruangan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-110",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Raka ingin memberi catatan singkat di samping baris kode Arduino-nya supaya mudah dibaca. Penulisan komentar satu baris yang tepat adalah ...",
+  "options": [
+   {
+    "text": "Menuliskan komentar setelah tanda slash ganda (//)",
+    "correct": true
+   },
+   {
+    "text": "Menuliskan komentar di antara /* dan */ saja",
+    "correct": false
+   },
+   {
+    "text": "Menuliskan komentar setelah tanda pagar (#)",
+    "correct": false
+   },
+   {
+    "text": "Menuliskan komentar di dalam tanda petik",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Komentar satu baris pada Arduino ditulis setelah tanda slash ganda (//).",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-111",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sekolah belum punya cukup papan Arduino asli, sehingga siswa memakai sebuah simulator daring untuk merancang sirkuit dan mencoba program mikrokontroler secara virtual. Nama simulator itu adalah ...",
+  "options": [
+   {
+    "text": "Tinkercad",
+    "correct": true
+   },
+   {
+    "text": "Photoshop",
+    "correct": false
+   },
+   {
+    "text": "Blender",
+    "correct": false
+   },
+   {
+    "text": "Audacity",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Tinkercad adalah simulator Arduino yang memungkinkan perancangan sirkuit dan pemrograman mikrokontroler secara virtual.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-112",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada proyek pengukur suhu ruangan, hasil pengukuran harus bisa dibaca langsung pada sebuah layar kecil. Komponen yang dipakai untuk menampilkan tulisan itu adalah ...",
+  "options": [
+   {
+    "text": "Text LCD",
+    "correct": true
+   },
+   {
+    "text": "Resistor",
+    "correct": false
+   },
+   {
+    "text": "Buzzer",
+    "correct": false
+   },
+   {
+    "text": "Kabel jumper",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Text LCD berfungsi menampilkan data dari program Arduino.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-113",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sensor cahaya menghasilkan tegangan yang berubah-ubah sesuai terang ruangan. Bagian Arduino yang dapat membaca tegangan analog semacam itu adalah ...",
+  "options": [
+   {
+    "text": "Analog Pin",
+    "correct": true
+   },
+   {
+    "text": "Digital Pin",
+    "correct": false
+   },
+   {
+    "text": "Pin GND",
+    "correct": false
+   },
+   {
+    "text": "Pin 5V",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Analog Pin memungkinkan pengukuran tegangan analog dari sensor.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-114",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Jika papan Arduino dibongkar, bagian-bagian pokok yang selalu ada di dalamnya meliputi ...",
+  "options": [
+   {
+    "text": "Mikrokontroler, tegangan regulator, dan pin I/O",
+    "correct": true
+   },
+   {
+    "text": "Layar, keyboard, dan mouse",
+    "correct": false
+   },
+   {
+    "text": "Kamera, mikrofon, dan speaker",
+    "correct": false
+   },
+   {
+    "text": "Baterai, kabel, dan saklar saja",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Komponen utama papan Arduino meliputi mikrokontroler, tegangan regulator, dan pin I/O.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-115",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Komponen yang berfungsi sebagai penghantar listrik untuk menghubungkan antar titik pada breadboard adalah ...",
+  "options": [
+   {
+    "text": "Kabel jumper",
+    "correct": true
+   },
+   {
+    "text": "Resistor",
+    "correct": false
+   },
+   {
+    "text": "LED",
+    "correct": false
+   },
+   {
+    "text": "Saklar",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Kabel jumper berfungsi sebagai konduktor listrik pada rangkaian Arduino.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-116",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kabel jumper yang kedua ujungnya berupa konektor perempuan (female) disebut kabel jumper ...",
+  "options": [
+   {
+    "text": "Female to Female",
+    "correct": true
+   },
+   {
+    "text": "Male to Male",
+    "correct": false
+   },
+   {
+    "text": "Male to Female",
+    "correct": false
+   },
+   {
+    "text": "Female to USB",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Kabel jumper Female to Female memiliki konektor perempuan di kedua ujungnya.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-117",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebelum memakai sebuah pin, programmer Arduino selalu memanggil pinMode() terlebih dahulu. Mengapa langkah itu penting?",
+  "options": [
+   {
+    "text": "Untuk mengatur mode operasi pin (input atau output)",
+    "correct": true
+   },
+   {
+    "text": "Untuk mempercepat internet",
+    "correct": false
+   },
+   {
+    "text": "Untuk menambah memori papan",
+    "correct": false
+   },
+   {
+    "text": "Untuk mengubah warna LED",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi pinMode() penting untuk mengatur mode operasi pin (input atau output).",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-118",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kelas 11 membuat alat penyiram tanaman otomatis. Alat itu harus mendeteksi apakah tanah di pot sudah kering. Sensor yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "Soil Moisture Sensor",
+    "correct": true
+   },
+   {
+    "text": "Sensor PIR",
+    "correct": false
+   },
+   {
+    "text": "Sensor ultrasonik",
+    "correct": false
+   },
+   {
+    "text": "Sensor gas",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Soil Moisture Sensor mendeteksi kelembapan tanah untuk sistem penyiram tanaman otomatis.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-119",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dua fungsi dalam program Arduino mempunyai tugas yang berbeda: satu dijalankan sekali di awal, satu lagi diulang terus. Perbedaan tugas kedua fungsi itu adalah ...",
+  "options": [
+   {
+    "text": "setup() dijalankan hanya sekali saat program dimulai, sedangkan loop() dijalankan secara berulang",
+    "correct": true
+   },
+   {
+    "text": "loop() dijalankan sekali, sedangkan setup() berulang",
+    "correct": false
+   },
+   {
+    "text": "Keduanya dijalankan sekali saja",
+    "correct": false
+   },
+   {
+    "text": "Keduanya tidak pernah dijalankan",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi setup() dijalankan hanya sekali saat program dimulai, sedangkan loop() dijalankan secara berulang.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-120",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Komponen Jaringan",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Konektor kecil di ujung kabel UTP yang dipakai untuk menghubungkan kabel jaringan ke port perangkat disebut ...",
+  "options": [
+   {
+    "text": "Konektor RJ45",
+    "correct": true
+   },
+   {
+    "text": "Kabel coaxial",
+    "correct": false
+   },
+   {
+    "text": "Antena Wi-Fi",
+    "correct": false
+   },
+   {
+    "text": "Kabel power",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Konektor RJ45 menghubungkan kabel jaringan dengan perangkat jaringan yang lain.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-121",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Komponen Jaringan",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam sebuah jaringan dengan topologi star yang memakai hub di tengah, apa yang terjadi jika hub tersebut mati?",
+  "options": [
+   {
+    "text": "Hanya satu komputer yang mati",
+    "correct": false
+   },
+   {
+    "text": "Jika hub mati, maka semua sambungan akan mati",
+    "correct": true
+   },
+   {
+    "text": "Jaringan menjadi lebih cepat",
+    "correct": false
+   },
+   {
+    "text": "Tidak ada pengaruh apa pun",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Pada topologi star dengan hub, matinya hub membuat semua sambungan ikut mati.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-122",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pengenalan Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bu Guru mencari aplikasi simulator Arduino yang bisa dibuka di browser tanpa memasang apa pun supaya semua siswa bisa langsung mencoba. Contoh aplikasi tersebut adalah ...",
+  "options": [
+   {
+    "text": "Tinkercad",
+    "correct": true
+   },
+   {
+    "text": "Arduino IDE versi desktop",
+    "correct": false
+   },
+   {
+    "text": "Microsoft Excel",
+    "correct": false
+   },
+   {
+    "text": "VLC Media Player",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Tinkercad adalah simulator Arduino berbasis daring yang dibuka lewat browser tanpa instalasi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-123",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah Raspberry Pi dihubungkan ke jaringan sekolah memakai kabel UTP. Port pada papan itu yang dipakai untuk transfer data lewat kabel adalah ...",
+  "options": [
+   {
+    "text": "Ethernet",
+    "correct": true
+   },
+   {
+    "text": "HDMI",
+    "correct": false
+   },
+   {
+    "text": "USB",
+    "correct": false
+   },
+   {
+    "text": "Audio jack",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Port Ethernet memungkinkan transfer data melalui kabel jaringan pada SBC.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-124",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam program lampu otomatis, baris kode untuk menyalakan lampu hanya berjalan saat sensor mendeteksi gelap. Struktur program seperti itu disebut struktur ...",
+  "options": [
+   {
+    "text": "Percabangan",
+    "correct": true
+   },
+   {
+    "text": "Perulangan",
+    "correct": false
+   },
+   {
+    "text": "Fungsi",
+    "correct": false
+   },
+   {
+    "text": "Komentar",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Struktur percabangan mengeksekusi kode berdasarkan kondisi tertentu yang terpenuhi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-125",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Arduino IDE hanya dapat dipasang pada komputer berbasis Windows.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Arduino dapat digunakan pada berbagai sistem operasi, tidak hanya Windows.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-126",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Rangkaian sementara dapat dibuat di atas breadboard tanpa proses solder.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Breadboard digunakan untuk membuat rangkaian sirkuit sementara tanpa solder.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-127",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Setiap komponen yang dipasang pada breadboard wajib disolder terlebih dahulu.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Breadboard tidak membutuhkan proses soldering untuk pemasangan komponen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-128",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Pin GPIO pada Raspberry Pi dapat dipakai untuk membaca data dari sensor maupun mengirim data ke perangkat lain.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "GPIO pada Raspberry Pi dapat digunakan untuk membaca dan menulis data.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-129",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Kaki LED tidak sama panjang karena LED memiliki dua kaki dengan polaritas berbeda.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "LED memiliki dua kaki dengan polaritas berbeda (anoda dan katoda).",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-130",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Sebuah mikrokontroler tidak dapat menerima masukan apa pun dari perangkat nirkabel; semua masukan harus lewat kabel.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Mikrokontroler juga dapat menerima input dari perangkat nirkabel, tidak hanya kabel.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-131",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Rangkaian & Komponen Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Resistor dapat dipasang bolak-balik karena tidak memiliki polaritas.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Resistor tidak memiliki polaritas sehingga pemasangannya bisa dibalik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-132",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Tinkercad adalah simulator Arduino yang dipakai tanpa koneksi internet.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Tinkercad adalah simulator Arduino berbasis daring sehingga membutuhkan koneksi internet.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-133",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: UnoArduSim hanya dapat mensimulasikan papan Arduino Uno dan tidak bisa dipakai untuk papan lain.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "UnoArduSim tidak hanya mendukung simulasi papan Arduino Uno.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-134",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Sistem Komputer",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Dengan UnoArduSim, kode Arduino dapat dicoba tanpa memakai perangkat keras fisik.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "UnoArduSim memungkinkan simulasi kode tanpa menggunakan perangkat keras fisik.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-135",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Tokoh matematikawan yang namanya menjadi asal kata 'algoritma' adalah ...",
+  "options": [
+   {
+    "text": "Al-Khwarizmi",
+    "correct": true
+   },
+   {
+    "text": "Isaac Newton",
+    "correct": false
+   },
+   {
+    "text": "Pythagoras",
+    "correct": false
+   },
+   {
+    "text": "Alan Turing",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Al-Khwarizmi dikenal sebagai penemu algoritma dan namanya menjadi asal kata algoritma.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-136",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Pada tahun 2006, seseorang memperkenalkan gagasan berpikir komputasional ke dunia pendidikan. Tokoh itu adalah ...",
+  "options": [
+   {
+    "text": "Jeanette M. Wing",
+    "correct": true
+   },
+   {
+    "text": "Grace Hopper",
+    "correct": false
+   },
+   {
+    "text": "Ada Lovelace",
+    "correct": false
+   },
+   {
+    "text": "Edsger Dijkstra",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Jeanette M. Wing memperkenalkan konsep berpikir komputasional pada tahun 2006.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-137",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Langkah-langkah dalam sebuah algoritma boleh ditulis tanpa urutan tertentu dan hasilnya tetap sama.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Algoritma adalah serangkaian langkah yang memiliki urutan tertentu.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-138",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Bagian program yang memeriksa kondisi lalu memilih tindakan disebut dengan loop.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Pemeriksaan kondisi dan pemilihan tindakan adalah seleksi kondisi, sedangkan loop adalah perulangan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-139",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Dekomposisi berarti menggabungkan masalah-masalah kecil menjadi satu masalah besar.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Dekomposisi adalah proses memecah masalah besar menjadi masalah-masalah kecil.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-140",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Memecah masalah besar menjadi bagian-bagian kecil hanya dapat dilakukan dengan bantuan komputer.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Dekomposisi tidak selalu membutuhkan bantuan komputer; merakit puzzle pun memakai dekomposisi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-141",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Kotak-kotak dan panah pada flowchart menunjukkan tahapan-tahapan dalam sebuah algoritma.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Flowchart digunakan untuk menggambarkan tahapan-tahapan dalam algoritma.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-142",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Memberi tanda // di depan baris kode Arduino membuat baris itu tidak dijalankan sementara waktu.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Komentar pada program Arduino ditulis menggunakan tanda // sehingga baris itu diabaikan saat program berjalan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-143",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Memakai library pada Arduino membuat programmer tidak perlu menulis sendiri semua kode dari nol.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Library pada Arduino mempermudah pengguna dalam menulis kode.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-144",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Kalau sebuah pin digital Arduino diberi nilai HIGH, itu artinya pin tersebut sedang menyala.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Pada Arduino, nilai HIGH menandakan pin digital dalam keadaan menyala.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-145",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Pseudocode hanya dapat dipakai untuk menulis program dalam bahasa Python.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Pseudocode tidak terikat pada satu bahasa pemrograman; ia dapat diterapkan pada bahasa apa pun.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-146",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Kalau sudah menemukan pola dalam sekumpulan data, kita dapat memperkirakan apa yang terjadi berikutnya.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Pengenalan pola digunakan untuk membuat prediksi dari data.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-147",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Pseudocode harus ditulis mengikuti aturan satu bahasa pemrograman tertentu.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Pseudocode tidak harus spesifik untuk satu bahasa pemrograman.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-148",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Dalam program Arduino, programmer wajib mendeklarasikan tipe data sebelum menggunakannya.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Semua tipe data pada Arduino harus dideklarasikan sebelum digunakan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-149",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Nama variabel dalam Arduino boleh diawali dengan angka, misalnya 2nilai.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Variabel dalam Arduino tidak dapat diberi nama dengan angka di awal.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-150",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Struktur Data",
+  "bentuk": "MATCH",
+  "level": "",
+  "stem": "Pasangkan setiap nama pada daftar berikut dengan penjelasan yang paling tepat untuknya:",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "",
+  "pairs": [
+   [
+    "Stack",
+    "Struktur data LIFO (Last In, First Out)."
+   ],
+   [
+    "Linked List",
+    "Kumpulan simpul yang saling terhubung dengan pointer."
+   ],
+   [
+    "Binary Search",
+    "Mencari data terurut dengan waktu O(log n)."
+   ],
+   [
+    "Bubble Sort",
+    "Mengurutkan data dengan membandingkan pasangan bersebelahan."
+   ]
+  ]
+ },
+ {
+  "id": "INF-151",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah tim siswa menyusun panduan langkah-demi-langkah untuk merakit robot. Bentuk penulisan algoritma berikut dapat dipakai, kecuali ...",
+  "options": [
+   {
+    "text": "Flowchart",
+    "correct": false
+   },
+   {
+    "text": "Pseudocode",
+    "correct": false
+   },
+   {
+    "text": "Narasi berurutan",
+    "correct": false
+   },
+   {
+    "text": "Model visual berbasis render 3D interaktif",
+    "correct": true
+   }
+  ],
+  "answer": "D",
+  "explanation": "Algoritma dapat ditulis sebagai flowchart, pseudocode, atau narasi berurutan; model visual render 3D bukan cara penulisan algoritma.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-152",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam program Arduino, sebuah kondisi bernilai TRUE jika nilainya ...",
+  "options": [
+   {
+    "text": "Sama dengan angka 0",
+    "correct": false
+   },
+   {
+    "text": "Sama dengan angka selain 0",
+    "correct": true
+   },
+   {
+    "text": "Berupa teks kosong",
+    "correct": false
+   },
+   {
+    "text": "Tidak memiliki nilai",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Dalam konteks boolean Arduino, TRUE berarti nilai yang sama dengan angka selain 0.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-153",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebelum memakai sebuah pin pada Arduino, programmer memanggil pinMode(7, OUTPUT). Tujuan pemanggilan itu adalah ...",
+  "options": [
+   {
+    "text": "Menentukan apakah pin adalah input atau output",
+    "correct": true
+   },
+   {
+    "text": "Mengirim data ke internet",
+    "correct": false
+   },
+   {
+    "text": "Menghapus program dari papan",
+    "correct": false
+   },
+   {
+    "text": "Mengubah tegangan papan",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi pinMode() menentukan apakah pin digunakan sebagai input atau output.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-154",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam setup(), Raka menulis Serial.begin(115200). Perintah itu berfungsi untuk ...",
+  "options": [
+   {
+    "text": "Memulai komunikasi serial dengan baud rate 115200",
+    "correct": true
+   },
+   {
+    "text": "Mengatur pin 115200 sebagai output",
+    "correct": false
+   },
+   {
+    "text": "Mengirim data ke printer",
+    "correct": false
+   },
+   {
+    "text": "Mematikan komunikasi serial",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi Serial.begin() memulai komunikasi serial dengan baud rate yang ditentukan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-155",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Program Arduino menampilkan sebuah bilangan desimal ke monitor serial dengan perintah Serial.print(4.56). Bilangan yang tampil pada monitor itu adalah ...",
+  "options": [
+   {
+    "text": "4.56",
+    "correct": true
+   },
+   {
+    "text": "4",
+    "correct": false
+   },
+   {
+    "text": "5",
+    "correct": false
+   },
+   {
+    "text": "456",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Serial.print(4.56) menampilkan angka 4.56 pada monitor serial.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-156",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dua cara menjelaskan algoritma adalah teks biasa dan pseudocode. Apa keunggulan pseudocode dibanding teks biasa?",
+  "options": [
+   {
+    "text": "Tidak ambigu dan mudah dipahami",
+    "correct": true
+   },
+   {
+    "text": "Harus ditulis dalam bahasa Inggris",
+    "correct": false
+   },
+   {
+    "text": "Hanya bisa dibaca komputer",
+    "correct": false
+   },
+   {
+    "text": "Lebih panjang dari kode asli",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Pseudocode tidak ambigu dan mudah dipahami dibandingkan deskripsi teks biasa.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-157",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Tujuan utama memecah program besar menjadi modul-modul kecil yang mandiri adalah ...",
+  "options": [
+   {
+    "text": "Memisahkan kode menjadi bagian kecil yang independen",
+    "correct": true
+   },
+   {
+    "text": "Membuat program tidak dapat diubah",
+    "correct": false
+   },
+   {
+    "text": "Menghapus semua fungsi",
+    "correct": false
+   },
+   {
+    "text": "Menggabungkan semua kode dalam satu baris",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Modularisasi bertujuan memisahkan kode menjadi bagian kecil yang independen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-158",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang siswa menyelesaikan soal rute perjalanan dengan memecah masalah, mengenali pola, lalu menyusun langkah yang sistematis. Cara berpikir itu disebut ...",
+  "options": [
+   {
+    "text": "Berpikir komputasional",
+    "correct": true
+   },
+   {
+    "text": "Berpikir acak",
+    "correct": false
+   },
+   {
+    "text": "Berpikir tanpa pola",
+    "correct": false
+   },
+   {
+    "text": "Berpikir hafalan",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Berpikir komputasional adalah cara memecahkan masalah menggunakan algoritma dan teknologi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-159",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam berpikir komputasional, saat merancang aplikasi kasir, seorang siswa mengabaikan warna meja kasir karena tidak berpengaruh pada perhitungan. Fokus pada hal penting dan mengabaikan yang tidak relevan disebut ...",
+  "options": [
+   {
+    "text": "Abstraksi",
+    "correct": true
+   },
+   {
+    "text": "Dekomposisi",
+    "correct": false
+   },
+   {
+    "text": "Pengenalan pola",
+    "correct": false
+   },
+   {
+    "text": "Algoritma",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Abstraksi berfokus pada hal penting dengan mengabaikan informasi yang tidak relevan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-160",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang siswa membuat program untuk menentukan rute tercepat antar kota dengan jarak tiap jalan yang berbeda-beda. Algoritma yang paling tepat karena mempertimbangkan bobot tiap jalan adalah ...",
+  "options": [
+   {
+    "text": "Algoritma Dijkstra",
+    "correct": true
+   },
+   {
+    "text": "Algoritma BFS tanpa bobot",
+    "correct": false
+   },
+   {
+    "text": "Algoritma sorting",
+    "correct": false
+   },
+   {
+    "text": "Algoritma pencarian teks",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Algoritma Dijkstra dapat bekerja lebih baik karena mempertimbangkan bobot rute.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-161",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam membuat algoritma, langkah pertama yang harus dilakukan adalah ...",
+  "options": [
+   {
+    "text": "Menelaah masalah",
+    "correct": true
+   },
+   {
+    "text": "Menulis kode program",
+    "correct": false
+   },
+   {
+    "text": "Menguji program",
+    "correct": false
+   },
+   {
+    "text": "Membuat tampilan",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Langkah pertama untuk menyelesaikan masalah dalam algoritma adalah menelaah masalah.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-162",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perintah tone(8, 440) pada Arduino dipakai untuk ...",
+  "options": [
+   {
+    "text": "Membuat suara pada Piezo Speaker",
+    "correct": true
+   },
+   {
+    "text": "Menyalakan LED",
+    "correct": false
+   },
+   {
+    "text": "Membaca sensor suhu",
+    "correct": false
+   },
+   {
+    "text": "Mengirim pesan Telegram",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi tone(pin, frekuensi) digunakan untuk membuat suara pada Piezo Speaker.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-163",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Berpikir Komputasional",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Saat menghadapi masalah besar seperti mengatur jadwal piket satu semester, langkah pertama berpikir komputasional yang dilakukan adalah ...",
+  "options": [
+   {
+    "text": "Dekomposisi",
+    "correct": true
+   },
+   {
+    "text": "Abstraksi",
+    "correct": false
+   },
+   {
+    "text": "Pengenalan pola",
+    "correct": false
+   },
+   {
+    "text": "Pengujian",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Langkah pertama dalam berpikir komputasional adalah dekomposisi, yaitu memecah masalah besar menjadi bagian kecil.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-164",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Algoritma & Pseudocode",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Saat menyusun algoritma untuk game sederhana, tim siswa menggambar flowchart terlebih dahulu. Apa gunanya gambar flowchart itu bagi mereka?",
+  "options": [
+   {
+    "text": "Memberikan gambaran visual dari alur proses",
+    "correct": true
+   },
+   {
+    "text": "Menggantikan kebutuhan akan kode program",
+    "correct": false
+   },
+   {
+    "text": "Membuat program berjalan lebih cepat",
+    "correct": false
+   },
+   {
+    "text": "Menghapus kesalahan secara otomatis",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Flowchart penting karena memberikan gambaran visual dari alur proses algoritma.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-165",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Rina menulis kode if (nilai >= 70 && hadir == true) untuk menentukan kelulusan. Simbol '>=' dan '==' pada kode itu termasuk jenis operator ...",
+  "options": [
+   {
+    "text": "Membandingkan dua nilai",
+    "correct": true
+   },
+   {
+    "text": "Menjumlahkan dua bilangan",
+    "correct": false
+   },
+   {
+    "text": "Menyimpan data ke memori",
+    "correct": false
+   },
+   {
+    "text": "Mengubah tipe data variabel",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Operator perbandingan seperti >= dan == dipakai untuk membandingkan dua nilai.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-166",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Untuk menyalakan LED yang terpasang di pin 9, programmer menulis sebuah perintah ke pin tersebut. Perintah yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "digitalWrite()",
+    "correct": true
+   },
+   {
+    "text": "digitalRead()",
+    "correct": false
+   },
+   {
+    "text": "analogWrite()",
+    "correct": false
+   },
+   {
+    "text": "pinMode()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perintah digitalWrite() digunakan untuk menulis nilai digital ke pin Arduino.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-167",
+  "topik": "PAT — Berpikir Komputasional & Algoritma",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Raka ingin menonaktifkan tiga baris kode Arduino sekaligus dengan komentar. Simbol pembuka dan penutup komentar multi-baris yang ia pakai adalah ...",
+  "options": [
+   {
+    "text": "/* */",
+    "correct": true
+   },
+   {
+    "text": "//",
+    "correct": false
+   },
+   {
+    "text": "#",
+    "correct": false
+   },
+   {
+    "text": "<!-- -->",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Komentar multi-baris pada Arduino ditulis di antara /* dan */.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-168",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Konsep Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Enam laptop di laboratorium saling terhubung dengan kabel UTP dan berbagi sebuah printer. Pernyataan yang tepat untuk situasi itu adalah ...",
+  "options": [
+   {
+    "text": "Jaringan komputer",
+    "correct": true
+   },
+   {
+    "text": "Sistem operasi",
+    "correct": false
+   },
+   {
+    "text": "Perangkat lunak",
+    "correct": false
+   },
+   {
+    "text": "Basis data",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Beberapa komputer yang saling terhubung dan berbagi data membentuk jaringan komputer.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-169",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Konsep Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Delapan komputer di ruang guru terhubung melalui switch dan saling berbagi file. Situasi itu disebut ...",
+  "options": [
+   {
+    "text": "Jaringan komputer",
+    "correct": true
+   },
+   {
+    "text": "Internet banking",
+    "correct": false
+   },
+   {
+    "text": "Komputer stand-alone",
+    "correct": false
+   },
+   {
+    "text": "Sistem pendingin",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Komputer-komputer yang saling terhubung dan berbagi data membentuk jaringan komputer.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-170",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Konsep Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Beberapa ponsel di kelas saling bertukar data memakai bluetooth. Pernyataan yang tepat untuk kalimat di atas adalah ...",
+  "options": [
+   {
+    "text": "Jaringan komputer",
+    "correct": true
+   },
+   {
+    "text": "Jaringan listrik",
+    "correct": false
+   },
+   {
+    "text": "Jaringan sosial",
+    "correct": false
+   },
+   {
+    "text": "Jaringan transportasi",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perangkat yang saling terhubung dan berbagi data, misalnya lewat bluetooth, membentuk jaringan komputer.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-171",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Konsep Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di dalam sebuah ruangan, empat komputer terhubung memakai Wi-Fi dan berbagi data. Hal itu merupakan contoh ...",
+  "options": [
+   {
+    "text": "Jaringan komputer",
+    "correct": true
+   },
+   {
+    "text": "Topologi bus",
+    "correct": false
+   },
+   {
+    "text": "Media transmisi",
+    "correct": false
+   },
+   {
+    "text": "Protokol HTTP",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Beberapa komputer yang saling terhubung dan berbagi data merupakan jaringan komputer.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-172",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Jenis Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sinta mengirim lagu dari ponsel ke laptopnya memakai bluetooth. Kegiatan itu termasuk kategori jaringan ...",
+  "options": [
+   {
+    "text": "PAN",
+    "correct": true
+   },
+   {
+    "text": "LAN",
+    "correct": false
+   },
+   {
+    "text": "MAN",
+    "correct": false
+   },
+   {
+    "text": "WAN",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Pengiriman data antar perangkat pribadi jarak dekat memakai bluetooth termasuk jaringan PAN.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-173",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Jenis Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Budi mengirim foto dari ponsel ke tablet temannya memakai aplikasi berbagi berkas tanpa internet. Kegiatan itu termasuk kategori jaringan ...",
+  "options": [
+   {
+    "text": "PAN",
+    "correct": true
+   },
+   {
+    "text": "LAN",
+    "correct": false
+   },
+   {
+    "text": "WAN",
+    "correct": false
+   },
+   {
+    "text": "Internet",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Berbagi berkas antar perangkat pribadi jarak dekat termasuk jaringan PAN.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-174",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Jenis Jaringan Komputer",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Ada jaringan yang menghubungkan komputer-komputer di berbagai negara menjadi satu jaringan raksasa. Nama jaringan itu adalah ...",
+  "options": [
+   {
+    "text": "INTERNET",
+    "correct": true
+   },
+   {
+    "text": "LAN",
+    "correct": false
+   },
+   {
+    "text": "MAN",
+    "correct": false
+   },
+   {
+    "text": "PAN",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Internet adalah jaringan dengan cakupan area paling luas.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-175",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Jenis Jaringan Komputer",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Tiga ruangan di sekolahmu — ruang kelas X, laboratorium bahasa, dan ruang BK — akan disambungkan ke dalam satu jaringan lokal. Buatlah rancangan jaringannya: sebutkan topologi pilihanmu beserta alasan, daftarkan perangkat yang diperlukan, dan berikan contoh pembagian alamat IP untuk ruangan-ruangan itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: topologi disebut (misalnya star) dengan alasan yang masuk akal (mudah dikelola, kerusakan satu kabel tidak melumpuhkan jaringan); perangkat disebut (switch, kabel UTP, access point bila perlu, router bila terhubung ke internet); skema IP privat benar (misalnya 192.168.2.0/24, subnet mask 255.255.255.0).",
+  "pairs": []
+ },
+ {
+  "id": "INF-176",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Media Transmisi",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di antara daftar berikut, manakah yang bukan merupakan jenis kabel jaringan?",
+  "options": [
+   {
+    "text": "Fiber optik",
+    "correct": false
+   },
+   {
+    "text": "UTP",
+    "correct": false
+   },
+   {
+    "text": "Coaxial",
+    "correct": false
+   },
+   {
+    "text": "UDP",
+    "correct": true
+   }
+  ],
+  "answer": "D",
+  "explanation": "UDP adalah protokol jaringan, bukan jenis kabel jaringan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-177",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Media Transmisi",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Dua gedung sekolahmu, gedung A dan gedung B, terpisah sejauh 250 meter. Kepala sekolah memintamu memilih cara menghubungkan kedua gedung itu. Uraikan kelebihan dan kekurangan tiap pilihan berikut — kabel UTP, kabel STP, kabel coaxial, fiber optik, Wi-Fi, dan Bluetooth — dari sisi kecepatan, jangkauan, ketahanan terhadap gangguan, dan biaya, lalu tentukan pilihanmu beserta alasannya!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: perbandingan benar untuk tiap media (UTP murah/jarak pendek, STP berpelindung, coaxial lebih tahan gangguan, fiber optik tercepat/jarak jauh, Wi-Fi praktis/jarak terbatas, Bluetooth jarak sangat pendek); pilihan untuk 250 meter tepat (fiber optik, atau Wi-Fi point-to-point) dengan alasan.",
+  "pairs": []
+ },
+ {
+  "id": "INF-178",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Media Transmisi",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di antara berbagai media penghantar data, manakah yang mampu membawa data paling cepat?",
+  "options": [
+   {
+    "text": "Cahaya",
+    "correct": true
+   },
+   {
+    "text": "Tembaga",
+    "correct": false
+   },
+   {
+    "text": "Udara",
+    "correct": false
+   },
+   {
+    "text": "Air",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Cahaya (pada fiber optik) adalah media penghantar yang paling cepat dalam membawa data.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-179",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Komponen Jaringan",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Alat yang dapat menghubungkan komputer dengan jaringan yang berbeda dan meneruskan data antarjaringan dengan lebih cepat adalah ...",
+  "options": [
+   {
+    "text": "Router",
+    "correct": true
+   },
+   {
+    "text": "Hub",
+    "correct": false
+   },
+   {
+    "text": "Kabel UTP",
+    "correct": false
+   },
+   {
+    "text": "Monitor",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Router menghubungkan komputer dengan jaringan yang berbeda dan meneruskan data antarjaringan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-180",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Komponen Jaringan",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Sebuah kantor kecil memiliki 10 komputer dalam satu ruangan dan satu koneksi internet. Jelaskan perangkat mana (Hub, Switch, atau Router) yang dipakai untuk (a) menghubungkan semua komputer dalam ruangan, (b) menghubungkan kantor itu ke internet, serta jelaskan perbedaan cara kerja ketiganya dan lapisan OSI-nya!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: Hub = meneruskan data ke semua port (lapisan fisik); Switch = meneruskan data hanya ke port tujuan berdasarkan MAC address (lapisan data link); Router = menghubungkan antarjaringan berdasarkan IP address (lapisan network); (a) switch paling tepat untuk menghubungkan komputer dalam ruangan, (b) router untuk koneksi internet; hub kurang tepat karena membanjiri semua port.",
+  "pairs": []
+ },
+ {
+  "id": "INF-181",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "Komponen Jaringan",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Supaya laptop di kelas bisa terhubung ke jaringan tanpa kabel, sekolah memasang sebuah perangkat pemancar sinyal di langit-langit. Peralatan itu adalah ...",
+  "options": [
+   {
+    "text": "Access Point",
+    "correct": true
+   },
+   {
+    "text": "Kabel LAN",
+    "correct": false
+   },
+   {
+    "text": "Switch",
+    "correct": false
+   },
+   {
+    "text": "Router",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Access Point membuat komputer bisa berkomunikasi memanfaatkan media udara.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-182",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Komputer guru memakai alamat 10.20.30.40. Alamat itu masuk IP kelas ...",
+  "options": [
+   {
+    "text": "A",
+    "correct": true
+   },
+   {
+    "text": "B",
+    "correct": false
+   },
+   {
+    "text": "C",
+    "correct": false
+   },
+   {
+    "text": "D",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Oktet pertama 10 berada pada rentang 1-126 sehingga termasuk IP kelas A.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-183",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "IP Address 198.51.100.7 termasuk dalam IP Address kelas ...",
+  "options": [
+   {
+    "text": "A",
+    "correct": false
+   },
+   {
+    "text": "B",
+    "correct": false
+   },
+   {
+    "text": "C",
+    "correct": true
+   },
+   {
+    "text": "D",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Oktet pertama 198 berada pada rentang 192-223 sehingga termasuk IP kelas C.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-184",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Perangkat di laboratorium memakai alamat 198.51.100.7. Alamat itu masuk IP kelas ...",
+  "options": [
+   {
+    "text": "A",
+    "correct": false
+   },
+   {
+    "text": "B",
+    "correct": true
+   },
+   {
+    "text": "C",
+    "correct": false
+   },
+   {
+    "text": "D",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Oktet pertama 172 berada pada rentang 128-191 sehingga termasuk IP kelas B.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-185",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Internet makin dipenuhi perangkat baru sehingga alamat IP mulai habis. Jelaskan mengapa dunia beralih dari IPv4 ke IPv6, bandingkan keduanya dari segi panjang alamat, format penulisan, dan jumlah alamat, lalu tuliskan satu contoh alamat IPv4 dan satu contoh alamat IPv6!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: IPv4 32-bit (4 oktet desimal, misalnya 192.168.1.1, sekitar 4,3 miliar alamat); IPv6 128-bit (8 kelompok heksadesimal, misalnya 2001:db8::1, jumlah alamat jauh lebih besar); alasan peralihan (kehabisan alamat IPv4, pertumbuhan perangkat IoT); contoh penulisan benar untuk keduanya.",
+  "pairs": []
+ },
+ {
+  "id": "INF-186",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Agar sebuah komputer dapat tersambung ke internet, alamat IP-nya harus berasal dari kelas ...",
+  "options": [
+   {
+    "text": "A, B, C",
+    "correct": true
+   },
+   {
+    "text": "D saja",
+    "correct": false
+   },
+   {
+    "text": "E saja",
+    "correct": false
+   },
+   {
+    "text": "A dan D",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Kelas IP A, B, dan C dapat digunakan sebagai alamat komputer agar bisa terhubung ke internet.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-187",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Di antara alamat berikut, manakah yang tidak dapat dipakai sebagai alamat komputer di jaringan?",
+  "options": [
+   {
+    "text": "192.168.1.5",
+    "correct": false
+   },
+   {
+    "text": "10.0.0.8",
+    "correct": false
+   },
+   {
+    "text": "127.0.0.1",
+    "correct": true
+   },
+   {
+    "text": "172.16.0.3",
+    "correct": false
+   }
+  ],
+  "answer": "C",
+  "explanation": "Alamat 127.0.0.1 adalah alamat loopback sehingga tidak bisa dipakai sebagai alamat komputer di jaringan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-188",
+  "topik": "PAT — Kolaborasi Daring",
+  "materi": "Kolaborasi Daring (Google Docs)",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebuah tim OSIS menyusun laporan kegiatan yang panjang di Google Docs. Mereka ingin beberapa anggota dapat memberi komentar tanpa mengubah isi dokumen. Cara yang tepat adalah ...",
+  "options": [
+   {
+    "text": "Membagikan dokumen dengan akses 'Pemberi komentar' kepada anggota tim",
+    "correct": true
+   },
+   {
+    "text": "Membuat beberapa salinan dokumen untuk tiap anggota",
+    "correct": false
+   },
+   {
+    "text": "Menghapus dokumen lalu membuat baru",
+    "correct": false
+   },
+   {
+    "text": "Mematikan akses internet anggota",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Akses 'Pemberi komentar' memungkinkan anggota memberi komentar tanpa mengubah isi dokumen.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-189",
+  "topik": "PAT — Kolaborasi Daring",
+  "materi": "Kolaborasi Daring (Google Docs)",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang siswa membuat dokumen proyek akhir di Google Docs dan ingin teman-temannya dapat menyisipkan bagian masing-masing. Cara berbagi yang tepat adalah ...",
+  "options": [
+   {
+    "text": "Memberikan akses 'Editor' hanya kepada teman yang ditentukan dan mengatur izin berbagi secara terbatas",
+    "correct": true
+   },
+   {
+    "text": "Memberikan akses Editor ke semua orang di internet",
+    "correct": false
+   },
+   {
+    "text": "Tidak membagikan dokumen sama sekali",
+    "correct": false
+   },
+   {
+    "text": "Mengirim dokumen lewat pos",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Memberikan akses Editor hanya kepada teman yang ditentukan dan mengatur izin berbagi secara terbatas adalah cara kolaborasi yang tepat.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-190",
+  "topik": "PAT — Kolaborasi Daring",
+  "materi": "Kolaborasi Daring (Google Docs)",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang siswa sedang membuat laporan di Google Docs dan ingin menyertakan grafik dari sumber online. Cara yang tepat adalah ...",
+  "options": [
+   {
+    "text": "Mengunduh grafik, menyisipkannya lewat menu Sisipkan > Gambar > Unggah dari komputer, lalu menuliskan keterangan sumber di bawahnya",
+    "correct": true
+   },
+   {
+    "text": "Menyalin tautan grafik tanpa mengunduhnya",
+    "correct": false
+   },
+   {
+    "text": "Memotret layar lalu menempel tanpa keterangan",
+    "correct": false
+   },
+   {
+    "text": "Mengetik ulang grafik sebagai teks biasa",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Grafik dari sumber online diunduh dahulu, disisipkan lewat Sisipkan > Gambar > Unggah dari komputer, dan diberi keterangan sumber di bawah gambar.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-191",
+  "topik": "PAT — Kolaborasi Daring",
+  "materi": "Kolaborasi Daring (Google Sheets)",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bu Guru mengajar 32 siswa dan sudah menulis nilai akhir mereka di Google Sheets. Ia ingin kolom sebelahnya otomatis menulis 'Lulus' bila nilainya 75 ke atas dan 'Tidak Lulus' bila di bawah itu. Fungsi Sheets yang ia perlukan adalah ...",
+  "options": [
+   {
+    "text": "Menggunakan fungsi IF untuk memeriksa apakah nilai akhir memenuhi kriteria kelulusan",
+    "correct": true
+   },
+   {
+    "text": "Menggunakan fungsi SUM saja",
+    "correct": false
+   },
+   {
+    "text": "Mengetik manual satu per satu",
+    "correct": false
+   },
+   {
+    "text": "Menggunakan fungsi AVERAGE saja",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi IF memeriksa apakah nilai akhir memenuhi kriteria kelulusan lalu memberi kategori Lulus atau Tidak Lulus.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-192",
+  "topik": "PAT — Kolaborasi Daring",
+  "materi": "Kolaborasi Daring (Google Sheets)",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang guru memiliki daftar nilai harian siswa di Google Sheets. Ia ingin menghitung total nilai, rata-rata, dan predikat kelulusan secara otomatis. Cara yang tepat adalah ...",
+  "options": [
+   {
+    "text": "Menggunakan fungsi SUM untuk total nilai, fungsi AVERAGE untuk rata-rata nilai, dan fungsi IF untuk menentukan predikat 'Lulus' atau 'Tidak Lulus' berdasarkan rata-rata nilai",
+    "correct": true
+   },
+   {
+    "text": "Menghitung manual dengan kalkulator lalu mengetik hasilnya",
+    "correct": false
+   },
+   {
+    "text": "Menggunakan fungsi SUM untuk semuanya",
+    "correct": false
+   },
+   {
+    "text": "Menghapus kolom nilai lalu membuat baru",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Total nilai dihitung dengan SUM, rata-rata dengan AVERAGE, dan predikat kelulusan dengan IF berdasarkan rata-rata nilai.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-193",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam CTBot, Raka ingin botnya mengenali perintah /jadwal dan menjalankan fungsi tertentu. Fungsi yang dipakai untuk menambahkan perintah yang dikaitkan dengan callback adalah ...",
+  "options": [
+   {
+    "text": "addCommand()",
+    "correct": true
+   },
+   {
+    "text": "sendMessage()",
+    "correct": false
+   },
+   {
+    "text": "getNewMessage()",
+    "correct": false
+   },
+   {
+    "text": "setTelegramToken()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi addCommand() menambahkan perintah yang dikaitkan dengan callback.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-194",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Untuk menghubungkan perintah '/halo' dengan fungsi balasan pada bot Telegram, fungsi CTBot yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "attachCommand()",
+    "correct": true
+   },
+   {
+    "text": "addCommand()",
+    "correct": false
+   },
+   {
+    "text": "handleMessage()",
+    "correct": false
+   },
+   {
+    "text": "WiFi.begin()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi attachCommand() menambahkan perintah khusus ke bot.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-195",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Bot Telegram harus membalas pesan pengguna dengan teks 'Halo, ada yang bisa dibantu?'. Fungsi CTBot untuk mengirim pesan itu adalah ...",
+  "options": [
+   {
+    "text": "sendMessage()",
+    "correct": true
+   },
+   {
+    "text": "getNewMessage()",
+    "correct": false
+   },
+   {
+    "text": "setTelegramToken()",
+    "correct": false
+   },
+   {
+    "text": "addCommand()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi sendMessage() mengirim pesan ke pengguna melalui Telegram.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-196",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam loop program bot, perintah yang dipakai untuk memeriksa apakah ada pesan baru yang masuk adalah ...",
+  "options": [
+   {
+    "text": "getNewMessage()",
+    "correct": true
+   },
+   {
+    "text": "sendMessage()",
+    "correct": false
+   },
+   {
+    "text": "attachCommand()",
+    "correct": false
+   },
+   {
+    "text": "delay()",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi getNewMessage() membaca pesan baru yang diterima oleh bot.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-197",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Papan NodeMCU ESP8266 dipakai dalam proyek IoT terutama karena mampu ...",
+  "options": [
+   {
+    "text": "Menghubungkan perangkat dengan jaringan Wi-Fi",
+    "correct": true
+   },
+   {
+    "text": "Mencetak dokumen",
+    "correct": false
+   },
+   {
+    "text": "Memutar video",
+    "correct": false
+   },
+   {
+    "text": "Mengisi daya baterai",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi utama NodeMCU ESP8266 dalam proyek IoT adalah menghubungkan perangkat dengan jaringan Wi-Fi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-198",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Saat membuat bot Telegram, BotFather memberikan sebuah kode rahasia. Kode itu disebut token bot dan fungsinya adalah ...",
+  "options": [
+   {
+    "text": "Kode akses untuk mengautentikasi bot dengan server Telegram",
+    "correct": true
+   },
+   {
+    "text": "Kata sandi Wi-Fi",
+    "correct": false
+   },
+   {
+    "text": "Nama pengguna bot",
+    "correct": false
+   },
+   {
+    "text": "Alamat IP bot",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Token bot adalah kode akses untuk mengautentikasi bot dengan server Telegram.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-199",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Langkah pertama sebelum memakai library CTBot dalam proyek Arduino adalah ...",
+  "options": [
+   {
+    "text": "Mengunduh dan menginstal library CTBot",
+    "correct": true
+   },
+   {
+    "text": "Mengunggah kode ke perangkat",
+    "correct": false
+   },
+   {
+    "text": "Membeli domain web",
+    "correct": false
+   },
+   {
+    "text": "Memasang kabel LAN",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Langkah pertama untuk memanfaatkan library CTBot adalah mengunduh dan menginstal library CTBot.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-200",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Setelah kode bot Telegram selesai ditulis, langkah terakhir agar bot berjalan di NodeMCU ESP8266 adalah ...",
+  "options": [
+   {
+    "text": "Mengunggah kode ke perangkat",
+    "correct": true
+   },
+   {
+    "text": "Menghapus library CTBot",
+    "correct": false
+   },
+   {
+    "text": "Mematikan Wi-Fi",
+    "correct": false
+   },
+   {
+    "text": "Mengganti token bot",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Langkah terakhir untuk menjalankan bot Telegram menggunakan NodeMCU ESP8266 adalah mengunggah kode ke perangkat.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-201",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Agar NodeMCU ESP8266 dapat menjalankan bot Telegram, dua hal yang wajib disiapkan adalah ...",
+  "options": [
+   {
+    "text": "Token bot dan kredensial Wi-Fi",
+    "correct": true
+   },
+   {
+    "text": "Kabel HDMI dan monitor",
+    "correct": false
+   },
+   {
+    "text": "Printer dan scanner",
+    "correct": false
+   },
+   {
+    "text": "Domain dan hosting",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Untuk menjalankan NodeMCU ESP8266 dengan library CTBot diperlukan token bot dan kredensial Wi-Fi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-202",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sinta salah menyalin token bot Telegram ke dalam kode. Akibatnya ...",
+  "options": [
+   {
+    "text": "Bot gagal terhubung ke server Telegram",
+    "correct": true
+   },
+   {
+    "text": "Bot menjadi lebih cepat",
+    "correct": false
+   },
+   {
+    "text": "Wi-Fi rumah mati",
+    "correct": false
+   },
+   {
+    "text": "Kode terhapus otomatis",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Jika token Telegram salah, bot gagal terhubung ke server Telegram.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-203",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sebelum bot dapat dipakai, programmer harus memasukkan token dari BotFather ke dalam program. Baris setTelegramToken() dalam library CTBot dipakai untuk ...",
+  "options": [
+   {
+    "text": "Mengatur token untuk menghubungkan bot dengan Telegram",
+    "correct": true
+   },
+   {
+    "text": "Mengirim pesan ke pengguna",
+    "correct": false
+   },
+   {
+    "text": "Membaca pesan baru",
+    "correct": false
+   },
+   {
+    "text": "Mengatur Wi-Fi",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi setTelegramToken() mengatur token untuk menghubungkan bot dengan Telegram.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-204",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Ketika ada pesan masuk dari pengguna Telegram, bot harus mengolahnya terlebih dahulu. Tugas utama fungsi handleMessage() pada CTBot adalah ...",
+  "options": [
+   {
+    "text": "Memproses pesan baru dari Telegram",
+    "correct": true
+   },
+   {
+    "text": "Mengunggah kode",
+    "correct": false
+   },
+   {
+    "text": "Mengatur token",
+    "correct": false
+   },
+   {
+    "text": "Mematikan bot",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi utama handleMessage() adalah memproses pesan baru dari Telegram.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-205",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Tim IoT sekolah memakai sebuah library agar NodeMCU bisa terhubung ke Telegram. Library yang mereka pakai itu digunakan untuk ...",
+  "options": [
+   {
+    "text": "Membuat bot Telegram untuk komunikasi IoT",
+    "correct": true
+   },
+   {
+    "text": "Membuat game Android",
+    "correct": false
+   },
+   {
+    "text": "Mengedit video",
+    "correct": false
+   },
+   {
+    "text": "Membuat basis data",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Library CTBot digunakan untuk membuat bot Telegram untuk komunikasi IoT.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-206",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Saat pengguna mengirim perintah ke bot, sebuah fungsi tertentu langsung dijalankan sebagai balasan. Fungsi semacam itu disebut callback. Contoh callback function dalam CTBot adalah ...",
+  "options": [
+   {
+    "text": "void lampuOn()",
+    "correct": true
+   },
+   {
+    "text": "int lampu = 13;",
+    "correct": false
+   },
+   {
+    "text": "delay(1000);",
+    "correct": false
+   },
+   {
+    "text": "Serial.begin(9600);",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi void lampuOn() adalah contoh callback function dalam CTBot.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-207",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kelompokmu membuat alat penyiram tanaman yang dikendalikan lewat Telegram memakai NodeMCU. Perangkat keras tambahan apa yang dapat dipakai untuk proyek semacam itu?",
+  "options": [
+   {
+    "text": "Breadboard dan relay",
+    "correct": true
+   },
+   {
+    "text": "Printer dan tinta",
+    "correct": false
+   },
+   {
+    "text": "Speaker aktif besar",
+    "correct": false
+   },
+   {
+    "text": "Hard disk eksternal",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Breadboard dan relay adalah perangkat keras tambahan yang dapat dipakai untuk proyek IoT berbasis Telegram dan NodeMCU.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-208",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Papan NodeMCU ESP8266 terhubung ke jaringan nirkabel dengan protokol Wi-Fi versi ...",
+  "options": [
+   {
+    "text": "802.11b/g/n",
+    "correct": true
+   },
+   {
+    "text": "802.11a saja",
+    "correct": false
+   },
+   {
+    "text": "Bluetooth 5.0",
+    "correct": false
+   },
+   {
+    "text": "4G LTE",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "NodeMCU ESP8266 berjalan pada protokol Wi-Fi versi 802.11b/g/n.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-209",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "NodeMCU ESP8266 tidak memakai kabel untuk berbicara dengan internet. Jalur komunikasi utama yang digunakannya adalah ...",
+  "options": [
+   {
+    "text": "Wi-Fi",
+    "correct": true
+   },
+   {
+    "text": "Bluetooth",
+    "correct": false
+   },
+   {
+    "text": "Kabel LAN",
+    "correct": false
+   },
+   {
+    "text": "Infrared",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Port komunikasi utama yang digunakan NodeMCU ESP8266 adalah Wi-Fi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-210",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Agar bot Telegram membalas saat pengguna menulis 'Hai', hal yang harus dilakukan adalah ...",
+  "options": [
+   {
+    "text": "Mengatur callback dengan attachCommand()",
+    "correct": true
+   },
+   {
+    "text": "Mengganti token bot",
+    "correct": false
+   },
+   {
+    "text": "Mematikan Wi-Fi",
+    "correct": false
+   },
+   {
+    "text": "Menghapus kode lama",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Untuk membuat bot merespon kata tertentu, atur callback dengan attachCommand().",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-211",
+  "topik": "PAT — Bot Telegram & CTBot",
+  "materi": "Bot Telegram & CTBot",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "NodeMCU di laboratorium harus tersambung ke Wi-Fi bernama 'Labkom' yang memakai kata sandi. Baris kode yang dipakai untuk menyambungkannya adalah ...",
+  "options": [
+   {
+    "text": "WiFi.begin(ssid, password)",
+    "correct": true
+   },
+   {
+    "text": "Serial.begin(9600)",
+    "correct": false
+   },
+   {
+    "text": "digitalWrite(13, HIGH)",
+    "correct": false
+   },
+   {
+    "text": "delay(1000)",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Fungsi WiFi.begin(ssid, password) menghubungkan NodeMCU ESP8266 ke jaringan Wi-Fi.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-212",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dalam pembuatan website portofolio, Dina memakai GitHub untuk menyimpan kode dan membagikannya ke guru. Fungsi utama GitHub adalah ...",
+  "options": [
+   {
+    "text": "Menyimpan, membagikan, dan melacak perubahan kode sumber proyek",
+    "correct": true
+   },
+   {
+    "text": "Mengedit foto dan video",
+    "correct": false
+   },
+   {
+    "text": "Menjalankan server basis data",
+    "correct": false
+   },
+   {
+    "text": "Membuat desain logo otomatis",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "GitHub berfungsi menyimpan, membagikan, dan melacak perubahan kode sumber proyek.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-213",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Setelah melakukan commit di komputer, Raka ingin perubahannya tersimpan juga di GitHub. Perintah yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "git push",
+    "correct": true
+   },
+   {
+    "text": "git clone",
+    "correct": false
+   },
+   {
+    "text": "git status",
+    "correct": false
+   },
+   {
+    "text": "git pull",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perintah git push mengunggah perubahan dari repositori lokal ke GitHub.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-214",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Layanan gratis dari GitHub yang dipakai untuk menampilkan website statis seperti portofolio disebut ...",
+  "options": [
+   {
+    "text": "GitHub Pages",
+    "correct": true
+   },
+   {
+    "text": "GitHub Desktop",
+    "correct": false
+   },
+   {
+    "text": "GitHub Classroom",
+    "correct": false
+   },
+   {
+    "text": "GitHub Marketplace",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "GitHub Pages adalah layanan hosting gratis dari GitHub untuk menampilkan website statis.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-215",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Sinta ingin menyalin repositori tugas dari GitHub ke laptopnya. Perintah yang dipakai adalah ...",
+  "options": [
+   {
+    "text": "git clone",
+    "correct": true
+   },
+   {
+    "text": "git commit",
+    "correct": false
+   },
+   {
+    "text": "git push",
+    "correct": false
+   },
+   {
+    "text": "git status",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perintah git clone menyalin repositori dari GitHub ke komputer lokal.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-216",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Setelah mengedit beberapa file portofolio, Dina menjalankan git commit. Apa yang dilakukan perintah itu?",
+  "options": [
+   {
+    "text": "Menyimpan perubahan file ke dalam riwayat (history) repositori lokal",
+    "correct": true
+   },
+   {
+    "text": "Menghapus repositori",
+    "correct": false
+   },
+   {
+    "text": "Mengunggah file ke internet",
+    "correct": false
+   },
+   {
+    "text": "Membuat akun GitHub baru",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perintah git commit menyimpan perubahan file ke dalam riwayat repositori lokal.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-217",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Orang lain membuka repositorimu dan ingin tahu cara memakai proyekmu. Berkas apa yang biasanya mereka baca pertama kali?",
+  "options": [
+   {
+    "text": "README.md",
+    "correct": true
+   },
+   {
+    "text": "index.html",
+    "correct": false
+   },
+   {
+    "text": "style.css",
+    "correct": false
+   },
+   {
+    "text": "data.txt",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "File README.md berisi penjelasan tentang isi dan cara menggunakan sebuah proyek di repositori GitHub.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-218",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Portofolio Dina sudah tersimpan di repositori GitHub, tetapi belum bisa dibuka lewat tautan web. Apa yang harus ia lakukan supaya situsnya tampil melalui GitHub Pages?",
+  "options": [
+   {
+    "text": "Mengaktifkan Pages pada pengaturan repositori dan memilih branch sumber",
+    "correct": true
+   },
+   {
+    "text": "Menghapus repositori lalu membuat baru",
+    "correct": false
+   },
+   {
+    "text": "Mengganti nama akun GitHub",
+    "correct": false
+   },
+   {
+    "text": "Memindahkan file ke komputer lain",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Website portofolio tampil di GitHub Pages setelah Pages diaktifkan pada pengaturan repositori dan branch sumber dipilih.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-219",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dua istilah yang sering tertukar adalah Git dan GitHub. Apa beda keduanya?",
+  "options": [
+   {
+    "text": "Git adalah sistem pelacak perubahan (version control), sedangkan GitHub adalah layanan penyimpanan repositori Git secara daring",
+    "correct": true
+   },
+   {
+    "text": "Git dan GitHub adalah hal yang sama persis",
+    "correct": false
+   },
+   {
+    "text": "Git adalah website, GitHub adalah aplikasi edit foto",
+    "correct": false
+   },
+   {
+    "text": "GitHub tidak memakai Git sama sekali",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Git adalah sistem pelacak perubahan, sedangkan GitHub adalah layanan penyimpanan repositori Git secara daring.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-220",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dina sudah mengedit tiga file portofolionya sore ini. Sebelum menyimpan perubahan itu, ia ingin mengecek file mana saja yang berubah. Perintah yang ia pakai adalah ...",
+  "options": [
+   {
+    "text": "git status",
+    "correct": true
+   },
+   {
+    "text": "git push",
+    "correct": false
+   },
+   {
+    "text": "git clone",
+    "correct": false
+   },
+   {
+    "text": "git commit",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Perintah git status menampilkan file yang berubah dan belum di-commit.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-221",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Dina bingung memilih tempat mempublikasikan portofolionya. Mengapa GitHub Pages menjadi pilihan yang baik untuk portofolio siswa?",
+  "options": [
+   {
+    "text": "Gratis, terhubung langsung dengan repositori, dan mudah dibagikan melalui tautan",
+    "correct": true
+   },
+   {
+    "text": "Berbayar dan sulit dibagikan",
+    "correct": false
+   },
+   {
+    "text": "Hanya bisa dibuka oleh pemilik akun",
+    "correct": false
+   },
+   {
+    "text": "Menghapus kode sumber proyek",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "GitHub Pages gratis, terhubung langsung dengan repositori, dan mudah dibagikan melalui tautan.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-222",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Halaman web yang datanya diambil dari basis data dapat di-hosting di GitHub Pages.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "GitHub Pages hanya dapat menampilkan website statis, bukan website dinamis yang memakai basis data.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-223",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Sebelum melakukan commit, file yang diubah perlu dipersiapkan dulu dengan perintah git add.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "Perintah git add digunakan untuk menyiapkan file yang akan disimpan melalui commit.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-224",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Begitu kode diunggah ke GitHub, halaman portofolio di GitHub Pages langsung berubah seketika tanpa menunggu.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Perubahan yang di-push ke GitHub tidak langsung tampil di GitHub Pages; ada proses penerbitan terlebih dahulu.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-225",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Isi berkas README di repositori biasanya memakai penulisan Markdown.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": true
+   },
+   {
+    "text": "Salah",
+    "correct": false
+   }
+  ],
+  "answer": "true",
+  "explanation": "File README.md pada umumnya ditulis dengan format Markdown.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-226",
+  "topik": "GitHub & AI — GitHub dan Portofolio",
+  "materi": "GitHub & GitHub Pages",
+  "bentuk": "TF",
+  "level": "",
+  "stem": "Pernyataan: Setiap akun GitHub dibatasi hanya untuk satu repositori saja.",
+  "options": [
+   {
+    "text": "Benar",
+    "correct": false
+   },
+   {
+    "text": "Salah",
+    "correct": true
+   }
+  ],
+  "answer": "false",
+  "explanation": "Satu akun GitHub boleh memiliki banyak repositori, tidak hanya satu.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-227",
+  "topik": "GitHub & AI — Pengembangan Web Berbantuan AI",
+  "materi": "AI sebagai Asisten Pemrograman",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kelas XII mendapat tugas membuat biodata web memakai Gemini Canvas. Dalam tugas itu, sebaiknya AI dipakai sebagai apa?",
+  "options": [
+   {
+    "text": "Membantu menghasilkan draf awal kode dan desain yang kemudian diperiksa dan disesuaikan oleh siswa",
+    "correct": true
+   },
+   {
+    "text": "Mengerjakan seluruh tugas tanpa perlu diperiksa",
+    "correct": false
+   },
+   {
+    "text": "Menggantikan guru dalam menilai",
+    "correct": false
+   },
+   {
+    "text": "Menghapus kode yang sudah dibuat",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "AI berperan membantu menghasilkan draf awal kode dan desain yang kemudian diperiksa dan disesuaikan oleh siswa.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-228",
+  "topik": "GitHub & AI — Pengembangan Web Berbantuan AI",
+  "materi": "AI sebagai Asisten Pemrograman",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kode website dari AI sudah jadi dan tersimpan di laptopmu. Apa hal terpenting yang harus kamu lakukan sebelum mengumpulkan tugas itu?",
+  "options": [
+   {
+    "text": "Memeriksa dan menguji kode tersebut, lalu memperbaiki bagian yang salah atau tidak sesuai",
+    "correct": true
+   },
+   {
+    "text": "Langsung mengumpulkan tanpa memeriksa",
+    "correct": false
+   },
+   {
+    "text": "Menghapus kode lalu menulis ulang dari nol",
+    "correct": false
+   },
+   {
+    "text": "Membagikan kode ke semua teman",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Setelah AI menghasilkan kode, langkah terpenting adalah memeriksa dan menguji kode lalu memperbaiki bagian yang salah.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-229",
+  "topik": "GitHub & AI — Pengembangan Web Berbantuan AI",
+  "materi": "AI sebagai Asisten Pemrograman",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Kamu ingin meminta AI membuatkan halaman portofolio untuk tugas akhir semester. Prompt manakah yang paling efektif untuk permintaan itu?",
+  "options": [
+   {
+    "text": "Buatkan website.",
+    "correct": false
+   },
+   {
+    "text": "Buatkan halaman portofolio untuk siswa kelas XII berisi biodata, galeri karya, dan formulir kontak, dengan warna hijau dan tata letak yang rapi.",
+    "correct": true
+   },
+   {
+    "text": "Buatkan halaman yang bagus.",
+    "correct": false
+   },
+   {
+    "text": "Buatkan portofolio untuk semua orang.",
+    "correct": false
+   }
+  ],
+  "answer": "B",
+  "explanation": "Prompt yang efektif menjelaskan isi, bagian halaman, warna, dan tata letak yang diinginkan secara rinci.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-230",
+  "topik": "GitHub & AI — Pengembangan Web Berbantuan AI",
+  "materi": "AI sebagai Asisten Pemrograman",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Seorang siswa langsung menyalin kode buatan AI ke tugasnya tanpa mengecek isinya. Apa risiko dari kebiasaan itu?",
+  "options": [
+   {
+    "text": "Kode dapat mengandung kesalahan, tidak sesuai kebutuhan, atau memakai pustaka yang tidak dikenal",
+    "correct": true
+   },
+   {
+    "text": "Kode pasti selalu benar",
+    "correct": false
+   },
+   {
+    "text": "Nilai otomatis menjadi sempurna",
+    "correct": false
+   },
+   {
+    "text": "Kode tidak bisa dibuka lagi",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "Kode hasil AI dapat mengandung kesalahan, tidak sesuai kebutuhan, atau memakai pustaka yang tidak dikenal.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-231",
+  "topik": "GitHub & AI — Pengembangan Web Berbantuan AI",
+  "materi": "AI sebagai Asisten Pemrograman",
+  "bentuk": "PG",
+  "level": "",
+  "stem": "Guru sering mengingatkan bahwa AI itu asisten, bukan pengganti. Apa maksud ungkapan itu dalam pembuatan website?",
+  "options": [
+   {
+    "text": "AI mempercepat pekerjaan rutin, tetapi keputusan desain, logika, dan tanggung jawab akhir tetap di tangan pengembang",
+    "correct": true
+   },
+   {
+    "text": "AI mengambil alih semua keputusan pengembang",
+    "correct": false
+   },
+   {
+    "text": "Pengembang tidak perlu belajar lagi",
+    "correct": false
+   },
+   {
+    "text": "AI melarang penggunaan kode manual",
+    "correct": false
+   }
+  ],
+  "answer": "A",
+  "explanation": "AI mempercepat pekerjaan rutin, tetapi keputusan desain, logika, dan tanggung jawab akhir tetap di tangan pengembang.",
+  "answer_points": "",
+  "pairs": []
+ },
+ {
+  "id": "INF-232",
+  "topik": "PAT — HTML & CSS",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Ada tiga teknik penulisan CSS (Inline, Internal, dan External). Sebutkan ketiganya, jelaskan masing-masing, dan beri satu contoh kode untuk tiap teknik!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: Inline ditulis di atribut style pada tag, contoh <p style=\"color: red;\">; Internal ditulis di dalam tag <style> pada <head> dan berlaku untuk satu halaman; External ditulis pada berkas .css terpisah lalu dihubungkan dengan <link>.",
+  "pairs": []
+ },
+ {
+  "id": "INF-233",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Laboratorium komputermu akan dipasangi jaringan baru dengan 20 komputer. Jelaskan lima istilah berikut — IP address, subnet mask, gateway, DNS server, dan access point — lalu tunjukkan pemakaian masing-masing pada jaringan laboratorium itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: IP address = alamat unik perangkat di jaringan, contoh 192.168.1.10; subnet mask = penentu batas jaringan, contoh 255.255.255.0; gateway = pintu keluar menuju jaringan lain/internet, contoh 192.168.1.1; DNS server = penerjemah nama domain ke alamat IP, contoh 8.8.8.8; access point = perangkat pemancar Wi-Fi; contoh studi kasus benar (misalnya 20 komputer lab memakai IP 192.168.1.11-30, subnet mask 255.255.255.0, gateway 192.168.1.1, DNS 8.8.8.8, access point untuk laptop guru).",
+  "pairs": []
+ },
+ {
+  "id": "INF-234",
+  "topik": "PAT — HTML & CSS",
+  "materi": "CSS Dasar & Selector",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Untuk project web buatanmu, model CSS mana yang kamu pakai — Inline, Internal, atau External? Tunjukkan satu contoh kode dari projectmu dan ceritakan alasanmu memilih model tersebut!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: menyebut salah satu model dengan benar; contoh kode sesuai model yang dipilih (Inline: atribut style; Internal: tag <style>; External: berkas .css + tag <link>); alasan memilih model masuk akal (misalnya External agar dapat dipakai banyak halaman).",
+  "pairs": []
+ },
+ {
+  "id": "INF-235",
+  "topik": "PAT — Sistem Komputer",
+  "materi": "Pemrograman Arduino",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Rancanglah sebuah alat sederhana berbasis mikrokontroler pada simulator Wokwi (wokwi.com) dengan tema bebas. Tuliskan tautan project Wokwi kamu dan jelaskan komponen yang dipakai serta cara kerjanya!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: tautan project Wokwi yang valid; komponen disebut (misalnya Arduino Uno, LED, sensor, resistor); cara kerja dijelaskan runtut (masukan -> proses -> keluaran).",
+  "pairs": []
+ },
+ {
+  "id": "INF-236",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Kelas XII akan memamerkan karya digitalnya di web sekolah. Buatlah halaman galeri yang menampilkan tiga karya beserta judul dan keterangan singkat tiap karya. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading, paragraf, dan gambar karya; penjelasan singkat isi halaman benar (menampilkan karya siswa).",
+  "pairs": []
+ },
+ {
+  "id": "INF-237",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Pengunjung web sekolah sering bertanya lewat telepon dan email. Buatlah halaman kontak yang memuat nomor telepon, alamat email, dan formulir pesan singkat. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading, paragraf, dan formulir atau daftar kontak; penjelasan singkat isi halaman benar (cara menghubungi sekolah atau pemilik web).",
+  "pairs": []
+ },
+ {
+  "id": "INF-238",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Calon siswa baru ingin mengenal sekolahmu lewat web. Buatlah halaman profil yang memuat sejarah singkat, visi, dan identitas sekolah. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading, paragraf profil, dan gambar; penjelasan singkat isi halaman benar (sejarah, visi, dan identitas sekolah).",
+  "pairs": []
+ },
+ {
+  "id": "INF-239",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Siswa kelas X sering lupa jadwal pelajarannya. Buatlah halaman jadwal yang memuat tabel hari, jam, dan mata pelajaran. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading dan tabel jadwal (hari, jam, mata pelajaran); penjelasan singkat isi halaman benar (jadwal pelajaran kelas).",
+  "pairs": []
+ },
+ {
+  "id": "INF-240",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Kantin sekolah ingin pembeli tahu harga makanan sebelum memesan. Buatlah halaman daftar harga yang memuat nama makanan, minuman, dan harganya. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading dan tabel atau daftar harga makanan dan minuman; penjelasan singkat isi halaman benar (daftar harga kantin sekolah).",
+  "pairs": []
+ },
+ {
+  "id": "INF-241",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Sekolah sering mengumumkan lomba dan libur di web. Buatlah halaman pengumuman yang memuat daftar pengumuman terbaru beserta tanggalnya. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading dan daftar pengumuman; penjelasan singkat isi halaman benar (informasi dan pengumuman sekolah).",
+  "pairs": []
+ },
+ {
+  "id": "INF-242",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Pengunjung ingin tahu siapa pembuat web ini. Buatlah halaman tentang kami yang memuat perkenalan pembuat web dan tujuan pembuatan web ini. Tuliskan kode HTML-nya dan jelaskan isi halaman itu!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: kode memakai struktur dasar HTML (<!DOCTYPE html>, <html>, <head>, <title>, <body>); berisi heading dan paragraf tentang pemilik atau pembuat web; penjelasan singkat isi halaman benar (perkenalan pembuat web).",
+  "pairs": []
+ },
+ {
+  "id": "INF-243",
+  "topik": "PAT — HTML & CSS",
+  "materi": "Struktur & Teks HTML",
+  "bentuk": "Esai",
+  "level": "",
+  "stem": "Sebutkan semua berkas yang ada pada project website yang kamu buat (misalnya berkas HTML, CSS, dan gambar), lalu jelaskan fungsi tiap berkas tersebut!",
+  "options": [],
+  "answer": "",
+  "explanation": "",
+  "answer_points": "Poin jawaban: menyebut berkas project (misalnya index.html, style.css, dan berkas gambar/foto); fungsi tiap berkas dijelaskan benar (HTML untuk struktur, CSS untuk tampilan, gambar untuk ilustrasi).",
+  "pairs": []
+ },
+ {
+  "id": "INF-244",
+  "topik": "PAT — Jaringan Komputer & Internet",
+  "materi": "IP Address",
+  "bentuk": "Isian",
+  "level": "",
+  "stem": "Project web kelas dapat dibuka di jaringan sekolah melalui alamat 192.168.10.25/web-kelas. Tuliskan bagian alamat IP-nya saja!",
+  "options": [],
+  "answer": "192.168.10.25",
+  "explanation": "Alamat IP adalah bagian 192.168.10.25 dari alamat 192.168.10.25/web-kelas.",
+  "answer_points": "",
+  "pairs": []
+ }
+]

@@ -1,0 +1,189 @@
+{
+ "title": "Materi Ringkas — Informatika Kelas XII",
+ "intro": "Materi belajar untuk web interaktif Informatika Kelas XII. Disusun dari kisi-kisi ASAS Informatika Kelas XII (40 indikator, penyusun Dwi Wahyudi, S.Kom., M.Pd.) dan cakupan topik bank soal PAT/HTML & CSS/GitHub & AI. Materi ini **bukan** salinan butir soal ujian — soal latihannya adalah soal paralel yang terpisah (lihat `questions_parallel.json`).",
+ "sections": [
+  {
+   "title": "Pengenalan Web & Tools",
+   "points": [
+    "World Wide Web (WWW) diciptakan oleh Tim Berners-Lee, yang juga mendirikan W3C.",
+    "Data antara web server dan web browser berpindah memakai protokol HTTP.",
+    "Dalam analogi anatomi front-end, HTML adalah kerangka/struktur halaman, sedangkan CSS adalah pakaian dan gaya penampilannya.",
+    "VS Code membantu menulis kode web; pintasan Shift + Alt + F merapikan susunan kode (indentasi) secara otomatis.",
+    "Halaman web yang baik dibuat dengan struktur HTML yang rapi, tampilan CSS yang konsisten, dan isi yang mudah dibaca."
+   ]
+  },
+  {
+   "title": "Struktur & Teks HTML",
+   "points": [
+    "Dokumen HTML5 diawali baris `<!DOCTYPE html>` sebagai petunjuk standar HTML5 untuk browser.",
+    "Elemen `<head>` menyimpan metadata dan informasi sistem yang tidak tampil secara visual; isi halaman berada di dalam `<body>`.",
+    "Pengodean karakter standar yang disarankan dalam HTML5 adalah UTF-8, ditulis lewat `<meta charset=\"utf-8\">`.",
+    "Heading memakai `<h1>` sampai `<h6>`: `<h1>` paling besar, `<h6>` paling kecil.",
+    "Tag `<hr>` membuat garis pemisah horizontal, sedangkan `<br>` membuat baris baru.",
+    "Tag `<strong>` menebalkan teks sekaligus memberi penekanan makna (semantik), berbeda dengan `<b>` yang hanya mengatur tampilan tebal.",
+    "Komentar HTML ditulis di antara `<!--` dan `-->` dan tidak tampil di browser."
+   ]
+  },
+  {
+   "title": "List, Hyperlink & Image",
+   "points": [
+    "Daftar berurutan (ordered list) memakai pasangan tag `<ol>` dan `<li>`; daftar tak berurutan memakai `<ul>` dan `<li>`.",
+    "Tautan dibuat dengan tag `<a>`; atribut `target=\"_blank\"` membuka tautan di tab atau jendela baru.",
+    "Gambar ditampilkan dengan tag `<img>`; atribut `alt` berisi teks alternatif yang tampil bila gambar gagal dimuat.",
+    "Tag `<img>` adalah tag tunggal (void element) yang tidak membutuhkan tag penutup."
+   ]
+  },
+  {
+   "title": "HTML Table",
+   "points": [
+    "Tabel dibuat dengan tag `<table>`; satu baris dibuat dengan `<tr>`, sel judul kolom dengan `<th>`, dan sel data biasa dengan `<td>`.",
+    "Atribut `colspan` menggabungkan beberapa kolom ke samping (horizontal), sedangkan `rowspan` menggabungkan beberapa baris ke bawah (vertikal).",
+    "Properti CSS `border-spacing` mengatur jarak antar garis pembatas sel-sel tabel.",
+    "Sel `<th>` tampil tebal secara bawaan karena berfungsi sebagai kepala/judul kolom."
+   ]
+  },
+  {
+   "title": "HTML Form",
+   "points": [
+    "Seluruh isian formulir dibungkus tag `<form>`; atribut `action` menentukan URL tujuan data, sedangkan `method` menentukan cara pengiriman data (`get` atau `post`).",
+    "Data sensitif (misalnya kata sandi) sebaiknya dikirim dengan `method=\"post\"` karena datanya tidak tampil di alamat browser.",
+    "Input `type=\"radio\"` hanya mengizinkan satu pilihan, sedangkan `type=\"checkbox\"` mengizinkan lebih dari satu pilihan.",
+    "Masukan teks singkat satu baris memakai `<input type=\"text\">`; masukan teks panjang multi-baris memakai `<textarea>`.",
+    "Tombol pada formulir dibuat dengan tag `<button>`, misalnya tombol Kirim."
+   ]
+  },
+  {
+   "title": "Semantic HTML, Div & Span",
+   "points": [
+    "Tag semantik HTML5 memberi makna pada bagian halaman: `<nav>` membungkus navigasi/menu utama, `<header>` bagian kepala, `<footer>` bagian kaki, `<section>` suatu bagian isi.",
+    "Elemen `<div>` bersifat block-level: selalu mulai pada baris baru dan dapat menampung elemen lain.",
+    "Elemen `<span>` bersifat inline: tidak membuat baris baru dan ukurannya mengikuti isi kontennya.",
+    "Memakai tag semantik membuat struktur halaman lebih jelas bagi pembaca, pengembang, dan mesin pencari."
+   ]
+  },
+  {
+   "title": "CSS Dasar, Selector & Layout",
+   "points": [
+    "Ada tiga teknik penulisan CSS: Inline (di atribut `style` pada tag), Internal (di dalam tag `<style>` pada `<head>`), dan External (berkas `.css` terpisah yang dihubungkan dengan `<link>` di `<head>`).",
+    "Untuk proyek dengan banyak halaman, External CSS paling direkomendasikan karena satu berkas dapat dipakai ulang dan mudah dipelihara.",
+    "Selector id diawali tanda pagar, misalnya `#header`; selector class diawali titik, misalnya `.menu`.",
+    "Properti penting: `color` untuk warna teks, `background-color` untuk warna latar, `font-size` untuk ukuran huruf, dan `font-style` untuk teks miring.",
+    "Elemen inline tidak berpindah baris baru dan lebar/tingginya mengikuti isi; lebar dan tingginya tidak dapat diatur bebas dengan `width`/`height`.",
+    "`padding` memberi jarak di dalam elemen (antara isi dan tepi), sedangkan `margin` memberi jarak di luar elemen.",
+    "Nilai `overflow: auto` menambahkan scrollbar hanya ketika isi konten meluap.",
+    "Flexbox mengatur tata letak satu dimensi: `justify-content` meratakan elemen anak pada main axis. Untuk tata letak dua dimensi (baris dan kolom), CSS Grid lebih cocok.",
+    "Nilai `position: fixed` membuat posisi elemen terkunci pada layar saat halaman di-scroll."
+   ]
+  },
+  {
+   "title": "Bootstrap",
+   "points": [
+    "Bootstrap adalah framework berisi berkas CSS dan JavaScript siap pakai untuk membuat komponen antarmuka yang responsif.",
+    "Unduhan Bootstrap terdiri dari folder utama `css/`, `js/`, dan `fonts/`.",
+    "Dengan Bootstrap, komponen seperti tombol, kartu, dan navigasi dapat dipakai tanpa menulis seluruh CSS dari nol.",
+    "Peran ketiganya dalam web modern: HTML menyusun struktur dan isi, CSS mengatur tampilan, JavaScript mengatur perilaku dan interaksi halaman."
+   ]
+  },
+  {
+   "title": "Sistem Komputer & Arduino",
+   "points": [
+    "Arduino adalah papan mikrokontroler yang mudah digunakan dan berbasis open-source; programnya disimpan dalam format file `.ino`.",
+    "Arduino IDE adalah perangkat lunak untuk menulis dan mengunggah program ke papan Arduino.",
+    "Single board computer (SBC) seperti Raspberry Pi adalah komputer kecil yang dapat bekerja mandiri mengendalikan perangkat input dan output; ia tidak memiliki slot RAM tambahan seperti PC.",
+    "GPIO adalah pin input/output serbaguna yang dapat dikonfigurasi pada papan mikrokontroler atau SBC.",
+    "Simulator seperti Tinkercad dan UnoArduSim memungkinkan rangkaian dan kode Arduino dicoba secara virtual, sehingga menghemat waktu dan biaya sebelum pengujian dengan perangkat fisik.",
+    "Tegangan catu daya Arduino sebaiknya tidak melebihi 12V; tegangan berlebih membuat regulator pada papan menjadi panas dan rusak.",
+    "Program Arduino hanya boleh memiliki satu fungsi `setup()`; dua fungsi `setup()` menyebabkan kesalahan kompilasi."
+   ]
+  },
+  {
+   "title": "Pemrograman Arduino",
+   "points": [
+    "Struktur program Arduino terdiri dari `setup()` yang dijalankan sekali saat awal (inisialisasi) dan `loop()` yang dijalankan berulang terus-menerus.",
+    "`pinMode(pin, INPUT/OUTPUT)` menentukan apakah sebuah pin dipakai sebagai input atau output.",
+    "`digitalWrite(pin, HIGH)` menghidupkan pin digital (misalnya menyalakan LED), sedangkan `digitalWrite(pin, LOW)` memadamkannya.",
+    "`digitalRead()` membaca nilai dari pin digital, dan `analogRead()` membaca tegangan analog dari sensor.",
+    "`delay()` menunda eksekusi program selama waktu tertentu dalam milidetik; misalnya `delay(1000)` berarti menunda 1 detik.",
+    "`Serial.begin(9600)` memulai komunikasi serial dengan baud rate 9600; `Serial.print()` menampilkan data ke monitor serial.",
+    "Dalam konteks boolean Arduino, nilai `TRUE` sama dengan angka selain 0, sedangkan `HIGH` menandakan pin digital dalam keadaan menyala.",
+    "Struktur percabangan (`if`) mengeksekusi kode hanya jika suatu kondisi terpenuhi; komentar satu baris ditulis setelah `//`, komentar multi-baris di antara `/*` dan `*/`.",
+    "Semua tipe data pada Arduino harus dideklarasikan sebelum digunakan, dan nama variabel tidak boleh diawali angka."
+   ]
+  },
+  {
+   "title": "Rangkaian & Komponen Arduino",
+   "points": [
+    "LED memiliki dua kaki dengan polaritas berbeda; LED yang dipasang tanpa resistor akan menerima arus terlalu besar sehingga terlalu panas dan rusak.",
+    "Resistor tidak memiliki polaritas sehingga pemasangannya bisa dibalik.",
+    "Breadboard dipakai untuk membuat rangkaian sirkuit sementara tanpa solder; kabel jumper berfungsi sebagai penghantar listrik antar titik pada breadboard.",
+    "Sensor mengubah besaran fisik menjadi sinyal listrik: sensor LDR mengukur intensitas cahaya, soil moisture sensor mengukur kelembapan tanah, sensor PIR mendeteksi gerakan manusia, dan sensor suhu (misalnya DHT11) mengukur suhu.",
+    "Pin analog pada Arduino memungkinkan pengukuran tegangan analog dari sensor; Text LCD dipakai untuk menampilkan tulisan/data dari program.",
+    "Mikrokontroler mengolah masukan dari sensor lalu mengendalikan keluaran (aktuator) seperti LED, buzzer, relay, dan pompa air DC.",
+    "Contoh alur sistem otomatis: tanah kering dibaca sensor kelembapan → Arduino memerintahkan relay → pompa air menyala; tanah sudah basah → pompa mati (memakai ambang batas/threshold)."
+   ]
+  },
+  {
+   "title": "Berpikir Komputasional, Algoritma & Pseudocode",
+   "points": [
+    "Berpikir komputasional adalah cara memecahkan masalah secara sistematis dengan bantuan algoritma dan teknologi; langkah pertamanya adalah dekomposisi.",
+    "Dekomposisi berarti memecah masalah besar menjadi masalah-masalah kecil; abstraksi berarti fokus pada hal penting dan mengabaikan informasi yang tidak relevan.",
+    "Pengenalan pola berarti menemukan kesamaan dalam data atau masalah, dan dapat dipakai untuk membuat prediksi.",
+    "Algoritma adalah serangkaian langkah yang memiliki urutan tertentu untuk menyelesaikan masalah; langkah pertama dalam membuat algoritma adalah menelaah masalah.",
+    "Algoritma dapat ditulis sebagai flowchart (kotak dan panah yang menggambarkan alur proses), pseudocode, atau narasi berurutan.",
+    "Pseudocode adalah penulisan algoritma semi-formal yang tidak ambigu dan mudah dipahami, serta tidak terikat pada satu bahasa pemrograman.",
+    "Modularisasi memecah program besar menjadi modul-modul kecil yang independen agar mudah dikelola.",
+    "Contoh struktur data dan algoritma: Hash Table mencari elemen dengan waktu rata-rata O(1), Binary Search Tree menyimpan data berurutan dengan pencarian O(log n), Queue memakai prinsip FIFO, dan Neural Network memproses data dengan pendekatan kecerdasan buatan.",
+    "Algoritma Dijkstra cocok untuk rute terpendek pada graf berbobot karena mempertimbangkan bobot tiap rute; Al-Khwarizmi dikenal sebagai penemu algoritma, dan Jeanette M. Wing memperkenalkan konsep berpikir komputasional pada tahun 2006."
+   ]
+  },
+  {
+   "title": "Jaringan Komputer, Media Transmisi & IP Address",
+   "points": [
+    "Jaringan komputer adalah beberapa komputer yang saling terhubung dan berbagi data, misalnya lewat kabel UTP, Wi-Fi, atau bluetooth.",
+    "Berdasarkan cakupan area: PAN (perangkat pribadi jarak dekat, misalnya bluetooth), LAN (area lokal), MAN (area kota), WAN/Internet (paling luas, menghubungkan jaringan di seluruh dunia).",
+    "Perangkat jaringan: Hub meneruskan data ke semua port (lapisan fisik), Switch meneruskan data hanya ke port tujuan berdasarkan MAC address (lapisan data link), Router menghubungkan antarjaringan berdasarkan IP address (lapisan network), dan Access Point memancarkan sinyal nirkabel.",
+    "Konektor RJ45 menghubungkan kabel UTP ke port perangkat; port Ethernet pada SBC memungkinkan transfer data melalui kabel jaringan.",
+    "Media transmisi kabel: UTP murah dengan jarak pendek, STP berpelindung, coaxial lebih tahan gangguan, dan fiber optik tercepat dengan jarak jauh (datanya dibawa cahaya). Media nirkabel: Wi-Fi praktis dengan jarak terbatas, Bluetooth untuk jarak sangat pendek.",
+    "IP Address adalah alamat unik perangkat di jaringan. IPv4 sepanjang 32-bit (4 oktet desimal, misalnya 192.168.1.1, sekitar 4,3 miliar alamat); IPv6 sepanjang 128-bit (8 kelompok heksadesimal, misalnya 2001:db8::1) dengan jumlah alamat jauh lebih besar.",
+    "Kelas IP dari oktet pertama: kelas A (1–126), kelas B (128–191), kelas C (192–223). Kelas A, B, dan C dapat dipakai sebagai alamat komputer yang terhubung ke internet.",
+    "Alamat 127.0.0.1 adalah alamat loopback sehingga tidak dapat dipakai sebagai alamat komputer di jaringan.",
+    "Istilah pendukung: subnet mask menentukan batas jaringan (misalnya 255.255.255.0), gateway adalah pintu keluar menuju jaringan lain/internet, dan DNS server menerjemahkan nama domain menjadi alamat IP.",
+    "Pada topologi star yang memakai hub, matinya hub membuat semua sambungan ikut mati."
+   ]
+  },
+  {
+   "title": "GitHub, GitHub Pages & AI sebagai Asisten",
+   "points": [
+    "Git adalah sistem pelacak perubahan (version control); GitHub adalah layanan daring untuk menyimpan repositori Git, membagikan, dan melacak perubahan kode sumber.",
+    "Perintah dasar Git: `git clone` menyalin repositori ke komputer lokal, `git status` melihat file yang berubah, `git add` menyiapkan file untuk commit, `git commit` menyimpan perubahan ke riwayat repositori lokal, dan `git push` mengunggah perubahan ke GitHub.",
+    "File `README.md` berisi penjelasan tentang isi dan cara menggunakan proyek, dan umumnya ditulis dengan format Markdown.",
+    "GitHub Pages adalah layanan hosting gratis dari GitHub untuk menampilkan website statis; caranya dengan mengaktifkan Pages pada pengaturan repositori dan memilih branch sumber.",
+    "GitHub Pages hanya menampilkan website statis (bukan website dinamis berbasis data), dan satu akun GitHub boleh memiliki banyak repositori.",
+    "AI (misalnya Gemini Canvas) berperan sebagai asisten: membantu menghasilkan draf awal kode dan desain, tetapi hasilnya wajib diperiksa dan diuji sebelum dipakai.",
+    "Prompt yang efektif untuk AI menjelaskan isi, bagian halaman, warna, dan tata letak yang diinginkan secara rinci.",
+    "Risiko menyalin kode AI tanpa memeriksa: kode dapat mengandung kesalahan, tidak sesuai kebutuhan, atau memakai pustaka yang tidak dikenal.",
+    "Prinsipnya: AI mempercepat pekerjaan rutin, tetapi keputusan desain, logika, dan tanggung jawab akhir tetap di tangan pengembang."
+   ]
+  },
+  {
+   "title": "Bot Telegram & IoT (CTBot dan NodeMCU)",
+   "points": [
+    "Bot Telegram dibuat dengan token dari BotFather; token adalah kode akses untuk mengautentikasi bot dengan server Telegram. Jika token salah, bot gagal terhubung.",
+    "NodeMCU ESP8266 adalah papan IoT yang terhubung ke jaringan Wi-Fi (protokol 802.11b/g/n); fungsi `WiFi.begin(ssid, password)` menghubungkannya ke Wi-Fi.",
+    "Library CTBot dipakai untuk membuat bot Telegram untuk komunikasi IoT; library ini diunduh dan diinstal terlebih dahulu sebelum dipakai.",
+    "Fungsi penting CTBot: `setTelegramToken()` mengatur token, `addCommand()` menambahkan perintah yang dikaitkan dengan callback, `attachCommand()` menambahkan perintah khusus ke bot, `getNewMessage()` membaca pesan baru, `sendMessage()` mengirim pesan ke pengguna, dan `handleMessage()` memproses pesan baru.",
+    "Contoh callback function adalah `void lampuOn()`; perangkat keras tambahan untuk proyek IoT berbasis Telegram dan NodeMCU antara lain breadboard dan relay.",
+    "Alur kerja bot: tulis kode → unggah kode ke perangkat → bot berjalan dan merespon perintah pengguna."
+   ]
+  },
+  {
+   "title": "Kolaborasi Daring (Google Docs & Sheets)",
+   "points": [
+    "Google Docs memungkinkan banyak orang bekerja pada satu dokumen: akses \"Pemberi komentar\" untuk memberi komentar tanpa mengubah isi, dan akses \"Editor\" untuk menyunting — berikan akses Editor hanya kepada orang yang ditentukan.",
+    "Grafik dari sumber online sebaiknya diunduh dahulu, lalu disisipkan lewat menu Sisipkan > Gambar > Unggah dari komputer, dan diberi keterangan sumber di bawah gambar.",
+    "Google Sheets membantu mengolah nilai: fungsi `SUM` menghitung total, `AVERAGE` menghitung rata-rata, dan `IF` menentukan kategori otomatis (misalnya \"Lulus\" atau \"Tidak Lulus\" berdasarkan nilai akhir).",
+    "Berbagi dokumen dengan izin yang terbatas menjaga keamanan sekaligus memungkinkan kolaborasi."
+   ]
+  }
+ ]
+}

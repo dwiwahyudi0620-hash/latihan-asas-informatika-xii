@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" style="--accent:#0d9488">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan ASAS — Informatika Kelas XII</title>
+<meta name="description" content="Latihan soal paralel ASAS Informatika Kelas XII: 244 soal, materi ringkas, simulasi 50 soal/90 menit. Soal mirip kisi-kisi, bukan soal ujian.">
+<meta name="theme-color" content="#0d9488">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<script>window.APP_CONFIG = {"appId": "informatika-xii", "title": "Latihan ASAS — Informatika Kelas XII", "homeInfo": "244 soal latihan paralel • 19 topik • Materi ringkas • Simulasi 50 soal / 90 menit.", "examISO": "2026-12-09T09:45:00+07:00", "examLabel": "Rabu 9 Des 2026, 09.45–11.15 WIB", "simCount": 50, "simMinutes": 90, "storageKey": "latihan-asas-informatika-xii-v1", "hasContoh": false};</script>
+</head>
+<body>
+<header class="app">
+  <div class="wrap">
+    <h1>Latihan ASAS — Informatika Kelas XII</h1>
+    <p class="sub">Informatika Kelas XII • ASAS Rabu 9 Desember 2026, 09.45–11.15 WIB</p>
+    <div class="topbar">
+      <span class="countdown" id="countdown">Menghitung mundur ke ASAS…</span>
+      <span class="tools">
+        <button class="toolbtn" id="fontDown" title="Perkecil huruf" aria-label="Perkecil huruf">A−</button>
+        <button class="toolbtn" id="fontUp" title="Perbesar huruf" aria-label="Perbesar huruf">A+</button>
+        <button class="toolbtn" id="themeToggle" title="Mode gelap/terang" aria-pressed="false">🌙 Gelap</button>
+      </span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="tabs" role="tablist" aria-label="Menu utama">
+    <button data-tab="home" class="active" role="tab">Beranda</button>
+    <button data-tab="latihan" role="tab">Latihan</button>
+    <button data-tab="simulasi" role="tab">Simulasi</button>
+    <button data-tab="materi" role="tab">Materi</button>
+    <button data-tab="statistik" role="tab">Statistik</button>
+  </nav>
+
+  <!-- BERANDA -->
+  <section class="tab active" id="tab-home">
+    <div class="card">
+      <h2>Selamat belajar! 👋</h2>
+      <p class="muted" id="homeInfo"></p>
+      <div class="statgrid" id="homeStats"></div>
+      <div class="row">
+        <button class="btn" id="ctaLatihan">▶ Mulai Latihan</button>
+        <button class="btn ghost" id="ctaSimulasi">⏱ Simulasi ASAS</button>
+      </div>
+      <p class="small muted" id="resumeLine" style="margin-top:12px"></p>
+    </div>
+    <div class="card">
+      <h2>Soal latihan paralel</h2>
+      <p>Soal di aplikasi ini <b>mirip</b> dengan kisi-kisi ASAS, <b>bukan</b> soal ujian yang ada di server e-learning. Gunakan untuk berlatih, lalu cek pembahasannya.</p>
+      <p class="small muted">Bisa dipakai offline setelah pertama kali dibuka (PWA). Progres tersimpan otomatis di HP ini.</p>
+    </div>
+  </section>
+
+  <!-- LATIHAN -->
+  <section class="tab" id="tab-latihan">
+    <div class="card">
+      <h2>Mode Latihan</h2>
+      <p class="muted">Jawab satu soal, langsung lihat benar/salah beserta pembahasannya.</p>
+      <label class="f" for="fTopik">Topik</label>
+      <select class="f" id="fTopik"></select>
+      <label class="f" for="fLevel">Tingkat kesulitan</label>
+      <select class="f" id="fLevel"></select>
+      <label class="f" for="fBentuk">Bentuk soal</label>
+      <select class="f" id="fBentuk"></select>
+      <div class="row" style="margin-top:12px">
+        <label class="row small"><input type="checkbox" id="fAcak" checked> Acak urutan soal</label>
+        <label class="row small"><input type="checkbox" id="fBookmarkOnly"> Hanya soal yang ditandai ⭐</label>
+      </div>
+      <button class="btn block" id="btnMulaiLatihan" style="margin-top:14px">Mulai Latihan</button>
+    </div>
+    <div class="card hidden" id="latihanBox">
+      <div class="row">
+        <span class="grow small muted" id="latihanPos"></span>
+        <button class="bookmark" id="latihanBookmark" title="Tandai soal sulit">☆</button>
+      </div>
+      <div class="progress"><i id="latihanBar" style="width:0%"></i></div>
+      <div id="latihanSoal"></div>
+      <div class="row" style="margin-top:12px">
+        <button class="btn ghost" id="btnLatihanPrev">← Sebelumnya</button>
+        <button class="btn grow" id="btnLatihanNext">Soal Berikutnya →</button>
+      </div>
+      <button class="btn ghost block" id="btnAkhiriLatihan" style="margin-top:8px">Akhiri Latihan</button>
+    </div>
+  </section>
+
+  <!-- SIMULASI -->
+  <section class="tab" id="tab-simulasi">
+    <div class="card" id="simSetup">
+      <h2>Simulasi ASAS</h2>
+      <p class="muted" id="simInfo"></p>
+      <ul class="small" id="simRules"></ul>
+      <button class="btn block" id="btnMulaiSimulasi">Mulai Simulasi</button>
+      <p class="small muted" id="simResumeNote" style="margin-top:10px"></p>
+    </div>
+    <div class="card hidden" id="simBox">
+      <div class="timer" id="simTimer">90:00</div>
+      <div class="grid" id="simGrid"></div>
+      <div class="row">
+        <span class="grow small muted" id="simPos"></span>
+        <button class="btn ghost small" id="simFlag">⚑ Tandai Ragu-ragu</button>
+      </div>
+      <div id="simSoal"></div>
+      <div class="row" style="margin-top:12px">
+        <button class="btn ghost" id="btnSimPrev">← Sebelumnya</button>
+        <button class="btn grow" id="btnSimNext">Berikutnya →</button>
+      </div>
+      <button class="btn warn block" id="btnSimSubmit" style="margin-top:12px">Selesai &amp; Lihat Nilai</button>
+    </div>
+    <div class="card hidden" id="simHasil">
+      <h2>Hasil Simulasi</h2>
+      <div class="statgrid" id="simSkor"></div>
+      <div class="row">
+        <button class="btn" id="btnBagikanSkor">📤 Bagikan Rekap Skor</button>
+        <button class="btn ghost" id="btnSimUlang">🔄 Simulasi Lagi</button>
+      </div>
+      <h3>Pembahasan</h3>
+      <div id="simReview"></div>
+    </div>
+  </section>
+
+  <!-- MATERI -->
+  <section class="tab" id="tab-materi">
+    <div class="card">
+      <h2>Materi Ringkas</h2>
+      <div class="searchbox">
+        <input class="f" id="materiSearch" type="search" placeholder="Cari materi… (mis. fungsi, tabel, loop)" aria-label="Cari materi">
+      </div>
+      <p class="small muted" id="materiCount"></p>
+      <div id="materiList"></div>
+    </div>
+    <div class="card hidden" id="contohCard">
+      <h2>Contoh Program Python</h2>
+      <p class="muted">Contoh program dari modul Fungsi di Python — baca dan pahami alurnya.</p>
+      <div id="contohList"></div>
+    </div>
+  </section>
+
+  <!-- STATISTIK -->
+  <section class="tab" id="tab-statistik">
+    <div class="card">
+      <h2>Statistik Belajar</h2>
+      <div class="statgrid" id="statGrid"></div>
+      <h3>Per topik</h3>
+      <div id="statTopik"></div>
+      <h3>Topik terlemah</h3>
+      <p id="statLemah" class="muted"></p>
+    </div>
+    <div class="card">
+      <h2>Soal yang ditandai ⭐</h2>
+      <div id="statBookmark"></div>
+    </div>
+    <div class="card">
+      <h2>Riwayat Simulasi</h2>
+      <div id="statSim"></div>
+      <div class="row" style="margin-top:12px">
+        <button class="btn" id="btnBagikanRekap">📤 Bagikan Rekap Belajar</button>
+        <button class="btn danger" id="btnReset">🗑 Hapus Semua Progres</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="app">
+    <p>Latihan ASAS — soal paralel, bukan soal ujian.<br>SMAN 2 Kota Mojokerto • Dibuat untuk belajar mandiri siswa.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="./app.js"></script>
+</body>
+</html>
